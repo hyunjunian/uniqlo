@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-03T20:16:26.108146+00:00",
+  "collected_at": "2026-12-05T02:01:00.678058+00:00",
   "source": "https://www.uniqlo.com/kr/api/commerce/v5/ko/products/taxonomies",
   "category_count": 265,
   "categories": [
@@ -1988,16 +1988,16 @@
     },
     {
       "level": "category",
-      "id": 58005,
-      "name": "스웨트 팬츠",
-      "key": "sweat-pants",
-      "path": "57892,57960,58005,",
+      "id": 58003,
+      "name": "진(청바지)",
+      "key": "jeans",
+      "path": "57892,57960,58003,",
       "gender_id": 57892,
       "gender_name": "WOMEN",
       "class_id": 57960,
       "class_name": "팬츠",
-      "category_id": 58005,
-      "category_name": "스웨트 팬츠",
+      "category_id": 58003,
+      "category_name": "진(청바지)",
       "parent_ids": [
         57892,
         57960
@@ -2007,9 +2007,9 @@
         "팬츠"
       ],
       "raw": {
-        "id": 58005,
-        "name": "스웨트 팬츠",
-        "key": "sweat-pants",
+        "id": 58003,
+        "name": "진(청바지)",
+        "key": "jeans",
         "parents": [
           {
             "id": 57892,
@@ -2064,16 +2064,16 @@
     },
     {
       "level": "category",
-      "id": 58003,
-      "name": "진(청바지)",
-      "key": "jeans",
-      "path": "57892,57960,58003,",
+      "id": 58005,
+      "name": "스웨트 팬츠",
+      "key": "sweat-pants",
+      "path": "57892,57960,58005,",
       "gender_id": 57892,
       "gender_name": "WOMEN",
       "class_id": 57960,
       "class_name": "팬츠",
-      "category_id": 58003,
-      "category_name": "진(청바지)",
+      "category_id": 58005,
+      "category_name": "스웨트 팬츠",
       "parent_ids": [
         57892,
         57960
@@ -2083,9 +2083,9 @@
         "팬츠"
       ],
       "raw": {
-        "id": 58003,
-        "name": "진(청바지)",
-        "key": "jeans",
+        "id": 58005,
+        "name": "스웨트 팬츠",
+        "key": "sweat-pants",
         "parents": [
           {
             "id": 57892,
@@ -5940,6 +5940,44 @@
     },
     {
       "level": "category",
+      "id": 124373,
+      "name": "장갑",
+      "key": "gloves",
+      "path": "57893,57972,124373,",
+      "gender_id": 57893,
+      "gender_name": "MEN",
+      "class_id": 57972,
+      "class_name": "액세서리",
+      "category_id": 124373,
+      "category_name": "장갑",
+      "parent_ids": [
+        57893,
+        57972
+      ],
+      "parent_names": [
+        "MEN",
+        "액세서리"
+      ],
+      "raw": {
+        "id": 124373,
+        "name": "장갑",
+        "key": "gloves",
+        "parents": [
+          {
+            "id": 57893,
+            "name": "MEN",
+            "key": "men"
+          },
+          {
+            "id": 57972,
+            "name": "액세서리",
+            "key": "accessories"
+          }
+        ]
+      }
+    },
+    {
+      "level": "category",
       "id": 67132,
       "name": "목도리",
       "key": "scarves-and-stoles",
@@ -5978,16 +6016,16 @@
     },
     {
       "level": "category",
-      "id": 124373,
-      "name": "장갑",
-      "key": "gloves",
-      "path": "57893,57972,124373,",
+      "id": 58071,
+      "name": "모자",
+      "key": "hats-and-caps",
+      "path": "57893,57972,58071,",
       "gender_id": 57893,
       "gender_name": "MEN",
       "class_id": 57972,
       "class_name": "액세서리",
-      "category_id": 124373,
-      "category_name": "장갑",
+      "category_id": 58071,
+      "category_name": "모자",
       "parent_ids": [
         57893,
         57972
@@ -5997,9 +6035,9 @@
         "액세서리"
       ],
       "raw": {
-        "id": 124373,
-        "name": "장갑",
-        "key": "gloves",
+        "id": 58071,
+        "name": "모자",
+        "key": "hats-and-caps",
         "parents": [
           {
             "id": 57893,
@@ -6076,44 +6114,6 @@
         "id": 58070,
         "name": "가방",
         "key": "bags",
-        "parents": [
-          {
-            "id": 57893,
-            "name": "MEN",
-            "key": "men"
-          },
-          {
-            "id": 57972,
-            "name": "액세서리",
-            "key": "accessories"
-          }
-        ]
-      }
-    },
-    {
-      "level": "category",
-      "id": 58071,
-      "name": "모자",
-      "key": "hats-and-caps",
-      "path": "57893,57972,58071,",
-      "gender_id": 57893,
-      "gender_name": "MEN",
-      "class_id": 57972,
-      "class_name": "액세서리",
-      "category_id": 58071,
-      "category_name": "모자",
-      "parent_ids": [
-        57893,
-        57972
-      ],
-      "parent_names": [
-        "MEN",
-        "액세서리"
-      ],
-      "raw": {
-        "id": 58071,
-        "name": "모자",
-        "key": "hats-and-caps",
         "parents": [
           {
             "id": 57893,
