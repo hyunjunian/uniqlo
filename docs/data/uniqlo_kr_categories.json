@@ -1,7 +1,7 @@
 {
-  "collected_at": "2026-12-14T08:42:38.985464+00:00",
+  "collected_at": "2026-12-15T14:46:56.808757+00:00",
   "source": "https://www.uniqlo.com/kr/api/commerce/v5/ko/products/taxonomies",
-  "category_count": 265,
+  "category_count": 266,
   "categories": [
     {
       "level": "gender",
@@ -5164,6 +5164,44 @@
         "id": 58950,
         "name": "PEACE FOR ALL",
         "key": "peace-for-all",
+        "parents": [
+          {
+            "id": 57893,
+            "name": "MEN",
+            "key": "men"
+          },
+          {
+            "id": 57967,
+            "name": "티셔츠 & 스웨트셔츠 & 후리스",
+            "key": "tops"
+          }
+        ]
+      }
+    },
+    {
+      "level": "category",
+      "id": 157816,
+      "name": "폴로셔츠 (카라티)",
+      "key": "polo-shirts",
+      "path": "57893,57967,157816,",
+      "gender_id": 57893,
+      "gender_name": "MEN",
+      "class_id": 57967,
+      "class_name": "티셔츠 & 스웨트셔츠 & 후리스",
+      "category_id": 157816,
+      "category_name": "폴로셔츠 (카라티)",
+      "parent_ids": [
+        57893,
+        57967
+      ],
+      "parent_names": [
+        "MEN",
+        "티셔츠 & 스웨트셔츠 & 후리스"
+      ],
+      "raw": {
+        "id": 157816,
+        "name": "폴로셔츠 (카라티)",
+        "key": "polo-shirts",
         "parents": [
           {
             "id": 57893,
