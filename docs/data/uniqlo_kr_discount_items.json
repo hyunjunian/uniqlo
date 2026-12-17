@@ -1,11 +1,11 @@
 {
-  "collected_at": "2026-12-16T09:00:46.545348+00:00",
+  "collected_at": "2026-12-17T01:02:09.281661+00:00",
   "source": "https://www.uniqlo.com/kr/api/commerce/v5/ko/",
   "pages_seen": 0,
   "product_pages_seen": 0,
   "api_requests_seen": 44,
   "category_paths_seen": 43,
-  "product_count": 497,
+  "product_count": 469,
   "products": [
     {
       "product_id": "E422992-000",
@@ -70,7 +70,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
-      "rating_count": 1543,
+      "rating_count": 1544,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/422992/item/krgoods_11_422992_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E422992-000/02?colorDisplayCode=11",
       "sales": true,
@@ -177,7 +177,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.6,
-      "rating_count": 461,
+      "rating_count": 460,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/450179/item/krgoods_28_450179_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E450179-000/01?colorDisplayCode=28",
       "sales": true,
@@ -203,6 +203,169 @@
       "discount_rate": 33
     },
     {
+      "product_id": "E450543-000",
+      "l1_id": "478543",
+      "name": "캐시미어크루넥스웨터",
+      "gender_category": "UNISEX",
+      "size_gender": "MEN",
+      "price_group": "00",
+      "price_krw": 99900,
+      "base_price_krw": 99900,
+      "promo_price_krw": 99900,
+      "price_flags": [
+        {
+          "code": "discount",
+          "name": "2026/12/17부터 가격인하",
+          "type": "price_flag",
+          "flag_color": "discount"
+        }
+      ],
+      "representative_color": {
+        "code": "COL66",
+        "display_code": "66",
+        "name": "BLUE",
+        "filter_code": "BLUE"
+      },
+      "colors": [
+        {
+          "code": "COL66",
+          "display_code": "66",
+          "name": "BLUE",
+          "filter_code": "BLUE"
+        },
+        {
+          "code": "COL01",
+          "display_code": "01",
+          "name": "OFF WHITE",
+          "filter_code": "WHITE"
+        },
+        {
+          "code": "COL03",
+          "display_code": "03",
+          "name": "GRAY",
+          "filter_code": "GRAY"
+        },
+        {
+          "code": "COL08",
+          "display_code": "08",
+          "name": "DARK GRAY",
+          "filter_code": "GRAY"
+        },
+        {
+          "code": "COL09",
+          "display_code": "09",
+          "name": "BLACK",
+          "filter_code": "BLACK"
+        },
+        {
+          "code": "COL15",
+          "display_code": "15",
+          "name": "RED",
+          "filter_code": "RED"
+        },
+        {
+          "code": "COL27",
+          "display_code": "27",
+          "name": "ORANGE",
+          "filter_code": "ORANGE"
+        },
+        {
+          "code": "COL32",
+          "display_code": "32",
+          "name": "BEIGE",
+          "filter_code": "BEIGE"
+        },
+        {
+          "code": "COL38",
+          "display_code": "38",
+          "name": "DARK BROWN",
+          "filter_code": "BROWN"
+        },
+        {
+          "code": "COL41",
+          "display_code": "41",
+          "name": "YELLOW",
+          "filter_code": "YELLOW"
+        },
+        {
+          "code": "COL56",
+          "display_code": "56",
+          "name": "OLIVE",
+          "filter_code": "GREEN"
+        },
+        {
+          "code": "COL58",
+          "display_code": "58",
+          "name": "DARK GREEN",
+          "filter_code": "GREEN"
+        },
+        {
+          "code": "COL69",
+          "display_code": "69",
+          "name": "NAVY",
+          "filter_code": "BLUE"
+        },
+        {
+          "code": "COL72",
+          "display_code": "72",
+          "name": "PURPLE",
+          "filter_code": "PURPLE"
+        },
+        {
+          "code": "COL76",
+          "display_code": "76",
+          "name": "PURPLE",
+          "filter_code": "PURPLE"
+        }
+      ],
+      "sizes": [
+        "3XL",
+        "4XL",
+        "L",
+        "M",
+        "S",
+        "XL",
+        "XXL"
+      ],
+      "available_sizes_count": 7,
+      "availability_status": "available",
+      "availability_label": "판매중",
+      "rating_average": 4.6,
+      "rating_count": 280,
+      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/450543/item/krgoods_66_450543_3x4.jpg",
+      "detail_url": "https://www.uniqlo.com/kr/ko/products/E450543-000/00?colorDisplayCode=66",
+      "sales": true,
+      "store_stock_only": false,
+      "categories": [
+        {
+          "path": "57892,95353,,",
+          "gender_id": 57892,
+          "gender_name": "WOMEN",
+          "class_id": 95353,
+          "class_name": "니트 & 가디건",
+          "category_id": null,
+          "category_name": null
+        },
+        {
+          "path": "57893,95355,,",
+          "gender_id": 57893,
+          "gender_name": "MEN",
+          "class_id": 95355,
+          "class_name": "니트 & 가디건",
+          "category_id": null,
+          "category_name": null
+        }
+      ],
+      "discount_started_on": "2026-12-17",
+      "limited_offer_ends_on": null,
+      "option_limited_discount": false,
+      "lowest_price_krw": 99900,
+      "original_price_krw": 129000,
+      "original_price_source": "price_history",
+      "discount_amount_krw": 29100,
+      "discount_rate": 23
+    },
+    {
       "product_id": "E450544-000",
       "l1_id": "450544",
       "name": "캐시미어터틀넥스웨터",
@@ -221,18 +384,12 @@
         }
       ],
       "representative_color": {
-        "code": "COL68",
-        "display_code": "68",
-        "name": "BLUE",
-        "filter_code": "BLUE"
+        "code": "COL03",
+        "display_code": "03",
+        "name": "GRAY",
+        "filter_code": "GRAY"
       },
       "colors": [
-        {
-          "code": "COL68",
-          "display_code": "68",
-          "name": "BLUE",
-          "filter_code": "BLUE"
-        },
         {
           "code": "COL03",
           "display_code": "03",
@@ -250,6 +407,12 @@
           "display_code": "14",
           "name": "RED",
           "filter_code": "RED"
+        },
+        {
+          "code": "COL68",
+          "display_code": "68",
+          "name": "BLUE",
+          "filter_code": "BLUE"
         },
         {
           "code": "COL69",
@@ -272,8 +435,8 @@
       "availability_label": "판매중",
       "rating_average": 4.5,
       "rating_count": 91,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/450544/item/krgoods_68_450544_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E450544-000/00?colorDisplayCode=68",
+      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/450544/item/krgoods_03_450544_3x4.jpg",
+      "detail_url": "https://www.uniqlo.com/kr/ko/products/E450544-000/00?colorDisplayCode=03",
       "sales": true,
       "store_stock_only": false,
       "categories": [
@@ -414,12 +577,6 @@
           "filter_code": "BEIGE"
         },
         {
-          "code": "COL26",
-          "display_code": "26",
-          "name": "ORANGE",
-          "filter_code": "ORANGE"
-        },
-        {
           "code": "COL67",
           "display_code": "67",
           "name": "BLUE",
@@ -534,7 +691,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 560,
+      "rating_count": 566,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/461003/item/krgoods_08_461003_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E461003-000/00?colorDisplayCode=08",
       "sales": true,
@@ -620,7 +777,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 475,
+      "rating_count": 479,
       "image_url": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/461013/item/goods_09_461013_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E461013-000/00?colorDisplayCode=09",
       "sales": true,
@@ -881,7 +1038,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 2259,
+      "rating_count": 2262,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/465185/item/krgoods_42_465185_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E465185-000/01?colorDisplayCode=18",
       "sales": true,
@@ -999,10 +1156,9 @@
         "M",
         "S",
         "XL",
-        "XS",
-        "XXL"
+        "XS"
       ],
-      "available_sizes_count": 8,
+      "available_sizes_count": 7,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
@@ -1066,6 +1222,190 @@
       "original_price_source": "regular_price",
       "discount_amount_krw": 10000,
       "discount_rate": 33
+    },
+    {
+      "product_id": "E465734-000",
+      "l1_id": "469479",
+      "name": "캐시미어크루넥스웨터",
+      "gender_category": "WOMEN",
+      "size_gender": "WOMEN",
+      "price_group": "00",
+      "price_krw": 99900,
+      "base_price_krw": 99900,
+      "promo_price_krw": 99900,
+      "price_flags": [
+        {
+          "code": "discount",
+          "name": "2026/12/17부터 가격인하",
+          "type": "price_flag",
+          "flag_color": "discount"
+        }
+      ],
+      "representative_color": {
+        "code": "COL03",
+        "display_code": "03",
+        "name": "GRAY",
+        "filter_code": "GRAY"
+      },
+      "colors": [
+        {
+          "code": "COL03",
+          "display_code": "03",
+          "name": "GRAY",
+          "filter_code": "GRAY"
+        },
+        {
+          "code": "COL01",
+          "display_code": "01",
+          "name": "OFF WHITE",
+          "filter_code": "WHITE"
+        },
+        {
+          "code": "COL08",
+          "display_code": "08",
+          "name": "DARK GRAY",
+          "filter_code": "GRAY"
+        },
+        {
+          "code": "COL09",
+          "display_code": "09",
+          "name": "BLACK",
+          "filter_code": "BLACK"
+        },
+        {
+          "code": "COL10",
+          "display_code": "10",
+          "name": "PINK",
+          "filter_code": "PINK"
+        },
+        {
+          "code": "COL11",
+          "display_code": "11",
+          "name": "PINK",
+          "filter_code": "PINK"
+        },
+        {
+          "code": "COL13",
+          "display_code": "13",
+          "name": "RED",
+          "filter_code": "RED"
+        },
+        {
+          "code": "COL19",
+          "display_code": "19",
+          "name": "WINE",
+          "filter_code": "RED"
+        },
+        {
+          "code": "COL31",
+          "display_code": "31",
+          "name": "BEIGE",
+          "filter_code": "BEIGE"
+        },
+        {
+          "code": "COL32",
+          "display_code": "32",
+          "name": "BEIGE",
+          "filter_code": "BEIGE"
+        },
+        {
+          "code": "COL39",
+          "display_code": "39",
+          "name": "DARK BROWN",
+          "filter_code": "BROWN"
+        },
+        {
+          "code": "COL42",
+          "display_code": "42",
+          "name": "YELLOW",
+          "filter_code": "YELLOW"
+        },
+        {
+          "code": "COL50",
+          "display_code": "50",
+          "name": "LIGHT GREEN",
+          "filter_code": "GREEN"
+        },
+        {
+          "code": "COL57",
+          "display_code": "57",
+          "name": "OLIVE",
+          "filter_code": "GREEN"
+        },
+        {
+          "code": "COL62",
+          "display_code": "62",
+          "name": "BLUE",
+          "filter_code": "BLUE"
+        },
+        {
+          "code": "COL66",
+          "display_code": "66",
+          "name": "BLUE",
+          "filter_code": "BLUE"
+        },
+        {
+          "code": "COL68",
+          "display_code": "68",
+          "name": "BLUE",
+          "filter_code": "BLUE"
+        },
+        {
+          "code": "COL69",
+          "display_code": "69",
+          "name": "NAVY",
+          "filter_code": "BLUE"
+        },
+        {
+          "code": "COL73",
+          "display_code": "73",
+          "name": "PURPLE",
+          "filter_code": "PURPLE"
+        },
+        {
+          "code": "COL99",
+          "display_code": "99",
+          "name": "Other",
+          "filter_code": "OTHER"
+        }
+      ],
+      "sizes": [
+        "3XL",
+        "L",
+        "M",
+        "S",
+        "XL",
+        "XS",
+        "XXL"
+      ],
+      "available_sizes_count": 7,
+      "availability_status": "available",
+      "availability_label": "판매중",
+      "rating_average": 4.7,
+      "rating_count": 335,
+      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/465734/item/krgoods_03_465734_3x4.jpg",
+      "detail_url": "https://www.uniqlo.com/kr/ko/products/E465734-000/00?colorDisplayCode=03",
+      "sales": true,
+      "store_stock_only": false,
+      "categories": [
+        {
+          "path": "57892,95353,,",
+          "gender_id": 57892,
+          "gender_name": "WOMEN",
+          "class_id": 95353,
+          "class_name": "니트 & 가디건",
+          "category_id": null,
+          "category_name": null
+        }
+      ],
+      "discount_started_on": "2026-12-17",
+      "limited_offer_ends_on": null,
+      "option_limited_discount": false,
+      "lowest_price_krw": 99900,
+      "original_price_krw": 129000,
+      "original_price_source": "price_history",
+      "discount_amount_krw": 29100,
+      "discount_rate": 23
     },
     {
       "product_id": "E465735-000",
@@ -1336,7 +1676,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
-      "rating_count": 474,
+      "rating_count": 475,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469410/item/krgoods_55_469410_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E469410-000/01?colorDisplayCode=55",
       "sales": true,
@@ -1517,7 +1857,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 375,
+      "rating_count": 376,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469740/item/krgoods_00_469740_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E469740-000/00?colorDisplayCode=00",
       "sales": true,
@@ -1626,7 +1966,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 476,
+      "rating_count": 480,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469742/item/krgoods_02_469742_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E469742-000/00?colorDisplayCode=02",
       "sales": true,
@@ -1711,7 +2051,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 579,
+      "rating_count": 584,
       "image_url": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469836/item/goods_09_469836_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E469836-000/00?colorDisplayCode=09",
       "sales": true,
@@ -1744,76 +2084,6 @@
       "original_price_source": "price_history",
       "discount_amount_krw": 2000,
       "discount_rate": 12
-    },
-    {
-      "product_id": "E469863-000",
-      "l1_id": "469863",
-      "name": "PUFFTECH컴팩트베스트",
-      "gender_category": "WOMEN",
-      "size_gender": "WOMEN",
-      "price_group": "01",
-      "price_krw": 39900,
-      "base_price_krw": 39900,
-      "promo_price_krw": 39900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/12/15부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        },
-        {
-          "code": "colorSizeLimitedPrice",
-          "name": "옵션할인",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL69",
-        "display_code": "69",
-        "name": "NAVY",
-        "filter_code": "BLUE"
-      },
-      "colors": [
-        {
-          "code": "COL69",
-          "display_code": "69",
-          "name": "NAVY",
-          "filter_code": "BLUE"
-        }
-      ],
-      "sizes": [
-        "XL"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.7,
-      "rating_count": 371,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469863/item/krgoods_69_469863_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E469863-000/01?colorDisplayCode=69",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,57958,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 57958,
-          "class_name": "아우터",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-12-15",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": true,
-      "lowest_price_krw": 29900,
-      "original_price_krw": 49900,
-      "original_price_source": "regular_price",
-      "discount_amount_krw": 10000,
-      "discount_rate": 20
     },
     {
       "product_id": "E469871-000",
@@ -1896,7 +2166,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 537,
+      "rating_count": 539,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469871/item/krgoods_38_469871_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E469871-000/00?colorDisplayCode=38",
       "sales": true,
@@ -1920,6 +2190,88 @@
       "original_price_source": "price_history",
       "discount_amount_krw": 20000,
       "discount_rate": 22
+    },
+    {
+      "product_id": "E470061-000",
+      "l1_id": "470061",
+      "name": "PUFFTECH컴팩트베스트",
+      "gender_category": "MEN",
+      "size_gender": "MEN",
+      "price_group": "00",
+      "price_krw": 39900,
+      "base_price_krw": 39900,
+      "promo_price_krw": 39900,
+      "price_flags": [
+        {
+          "code": "discount",
+          "name": "2026/12/17부터 가격인하",
+          "type": "price_flag",
+          "flag_color": "discount"
+        }
+      ],
+      "representative_color": {
+        "code": "COL08",
+        "display_code": "08",
+        "name": "DARK GRAY",
+        "filter_code": "GRAY"
+      },
+      "colors": [
+        {
+          "code": "COL08",
+          "display_code": "08",
+          "name": "DARK GRAY",
+          "filter_code": "GRAY"
+        },
+        {
+          "code": "COL09",
+          "display_code": "09",
+          "name": "BLACK",
+          "filter_code": "BLACK"
+        },
+        {
+          "code": "COL69",
+          "display_code": "69",
+          "name": "NAVY",
+          "filter_code": "BLUE"
+        }
+      ],
+      "sizes": [
+        "3XL",
+        "4XL",
+        "L",
+        "M",
+        "S",
+        "XL",
+        "XXL"
+      ],
+      "available_sizes_count": 7,
+      "availability_status": "available",
+      "availability_label": "판매중",
+      "rating_average": 4.8,
+      "rating_count": 259,
+      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/470061/item/krgoods_08_470061_3x4.jpg",
+      "detail_url": "https://www.uniqlo.com/kr/ko/products/E470061-000/00?colorDisplayCode=08",
+      "sales": true,
+      "store_stock_only": false,
+      "categories": [
+        {
+          "path": "57893,57966,,",
+          "gender_id": 57893,
+          "gender_name": "MEN",
+          "class_id": 57966,
+          "class_name": "아우터",
+          "category_id": null,
+          "category_name": null
+        }
+      ],
+      "discount_started_on": "2026-12-17",
+      "limited_offer_ends_on": null,
+      "option_limited_discount": false,
+      "lowest_price_krw": 39900,
+      "original_price_krw": 49900,
+      "original_price_source": "price_history",
+      "discount_amount_krw": 10000,
+      "discount_rate": 20
     },
     {
       "product_id": "E470118-000",
@@ -1967,9 +2319,10 @@
       ],
       "sizes": [
         "M",
-        "S"
+        "S",
+        "XL"
       ],
-      "available_sizes_count": 2,
+      "available_sizes_count": 3,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
@@ -2389,7 +2742,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 608,
+      "rating_count": 609,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/470542/item/krgoods_09_470542_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E470542-000/00?colorDisplayCode=09",
       "sales": true,
@@ -2480,7 +2833,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 1353,
+      "rating_count": 1354,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/470549/item/krgoods_09_470549_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E470549-000/00?colorDisplayCode=09",
       "sales": true,
@@ -2596,7 +2949,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 1585,
+      "rating_count": 1587,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/471809/item/krgoods_08_471809_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E471809-000/00?colorDisplayCode=08",
       "sales": true,
@@ -2674,76 +3027,6 @@
       "original_price_source": "price_history",
       "discount_amount_krw": 10000,
       "discount_rate": 20
-    },
-    {
-      "product_id": "E471947-000",
-      "l1_id": "471947",
-      "name": "삭스(파일라인)",
-      "gender_category": "MEN",
-      "size_gender": "MEN",
-      "price_group": "01",
-      "price_krw": 2900,
-      "base_price_krw": 2900,
-      "promo_price_krw": 2900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/06/16부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        },
-        {
-          "code": "colorSizeLimitedPrice",
-          "name": "옵션할인",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL55",
-        "display_code": "55",
-        "name": "GREEN",
-        "filter_code": "GREEN"
-      },
-      "colors": [
-        {
-          "code": "COL68",
-          "display_code": "68",
-          "name": "BLUE",
-          "filter_code": "BLUE"
-        }
-      ],
-      "sizes": [
-        "26cm"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.6,
-      "rating_count": 29,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/471947/item/goods_68_471947_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E471947-000/01?colorDisplayCode=55",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57893,57970,,",
-          "gender_id": 57893,
-          "gender_name": "MEN",
-          "class_id": 57970,
-          "class_name": "이너웨어",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-06-16",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": true,
-      "lowest_price_krw": 2900,
-      "original_price_krw": 4900,
-      "original_price_source": "regular_price",
-      "discount_amount_krw": 2000,
-      "discount_rate": 41
     },
     {
       "product_id": "E471958-000",
@@ -3102,12 +3385,6 @@
           "display_code": "34",
           "name": "BROWN",
           "filter_code": "BROWN"
-        },
-        {
-          "code": "COL42",
-          "display_code": "42",
-          "name": "YELLOW",
-          "filter_code": "YELLOW"
         }
       ],
       "sizes": [
@@ -3116,14 +3393,13 @@
         "M",
         "S",
         "XL",
-        "XS",
         "XXL"
       ],
-      "available_sizes_count": 7,
+      "available_sizes_count": 6,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 647,
+      "rating_count": 648,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/475053/item/krgoods_10_475053_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E475053-000/01?colorDisplayCode=19",
       "sales": true,
@@ -3188,15 +3464,14 @@
       ],
       "sizes": [
         "3XL",
-        "XL",
         "XS",
         "XXL"
       ],
-      "available_sizes_count": 4,
+      "available_sizes_count": 3,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 4449,
+      "rating_count": 4448,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/475344/item/krgoods_39_475344_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E475344-000/02?colorDisplayCode=39",
       "sales": true,
@@ -3227,14 +3502,14 @@
       "name": "저지배럴레그팬츠(다리길이77cm·긴기장)",
       "gender_category": "UNISEX",
       "size_gender": "WOMEN",
-      "price_group": "02",
-      "price_krw": 29900,
-      "base_price_krw": 29900,
-      "promo_price_krw": 29900,
+      "price_group": "01",
+      "price_krw": 39900,
+      "base_price_krw": 39900,
+      "promo_price_krw": 39900,
       "price_flags": [
         {
           "code": "discount",
-          "name": "2026/11/17부터 가격인하",
+          "name": "2026/12/15부터 가격인하",
           "type": "price_flag",
           "flag_color": "discount"
         },
@@ -3246,29 +3521,41 @@
         }
       ],
       "representative_color": {
-        "code": "COL69",
-        "display_code": "69",
-        "name": "NAVY",
-        "filter_code": "BLUE"
+        "code": "COL56",
+        "display_code": "56",
+        "name": "OLIVE",
+        "filter_code": "GREEN"
       },
       "colors": [
         {
-          "code": "COL39",
-          "display_code": "39",
-          "name": "DARK BROWN",
-          "filter_code": "BROWN"
+          "code": "COL56",
+          "display_code": "56",
+          "name": "OLIVE",
+          "filter_code": "GREEN"
+        },
+        {
+          "code": "COL30",
+          "display_code": "30",
+          "name": "NATURAL",
+          "filter_code": "BEIGE"
         }
       ],
       "sizes": [
-        "S"
+        "3XL",
+        "L",
+        "M",
+        "S",
+        "XL",
+        "XS",
+        "XXL"
       ],
-      "available_sizes_count": 1,
+      "available_sizes_count": 7,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 376,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/477345/item/krgoods_39_477345_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E477345-000/02?colorDisplayCode=69",
+      "rating_count": 377,
+      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/477345/item/krgoods_56_477345_3x4.jpg",
+      "detail_url": "https://www.uniqlo.com/kr/ko/products/E477345-000/01?colorDisplayCode=56",
       "sales": true,
       "store_stock_only": false,
       "categories": [
@@ -3291,14 +3578,14 @@
           "category_name": null
         }
       ],
-      "discount_started_on": "2026-11-17",
+      "discount_started_on": "2026-12-15",
       "limited_offer_ends_on": null,
       "option_limited_discount": true,
       "lowest_price_krw": 29900,
       "original_price_krw": 49900,
       "original_price_source": "regular_price",
-      "discount_amount_krw": 20000,
-      "discount_rate": 40
+      "discount_amount_krw": 10000,
+      "discount_rate": 20
     },
     {
       "product_id": "E478123-000",
@@ -3762,8 +4049,8 @@
       "available_sizes_count": 6,
       "availability_status": "available",
       "availability_label": "판매중",
-      "rating_average": 4.7,
-      "rating_count": 211,
+      "rating_average": 4.8,
+      "rating_count": 210,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/478168/item/krgoods_03_478168_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E478168-000/00?colorDisplayCode=03",
       "sales": true,
@@ -3983,6 +4270,80 @@
       "discount_rate": 25
     },
     {
+      "product_id": "E478427-000",
+      "l1_id": "478427",
+      "name": "BT PUFFTECH워셔블파카",
+      "gender_category": "BABY",
+      "size_gender": "BABY",
+      "price_group": "00",
+      "price_krw": 39900,
+      "base_price_krw": 39900,
+      "promo_price_krw": 39900,
+      "price_flags": [
+        {
+          "code": "discount",
+          "name": "2026/12/17부터 가격인하",
+          "type": "price_flag",
+          "flag_color": "discount"
+        }
+      ],
+      "representative_color": {
+        "code": "COL10",
+        "display_code": "10",
+        "name": "PINK",
+        "filter_code": "PINK"
+      },
+      "colors": [
+        {
+          "code": "COL10",
+          "display_code": "10",
+          "name": "PINK",
+          "filter_code": "PINK"
+        }
+      ],
+      "sizes": [
+        "100(24-36개월)",
+        "90(18-24개월)"
+      ],
+      "available_sizes_count": 2,
+      "availability_status": "available",
+      "availability_label": "판매중",
+      "rating_average": 5,
+      "rating_count": 23,
+      "image_url": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/478427/item/goods_10_478427_3x4.jpg",
+      "detail_url": "https://www.uniqlo.com/kr/ko/products/E478427-000/00?colorDisplayCode=10",
+      "sales": true,
+      "store_stock_only": false,
+      "categories": [
+        {
+          "path": "57925,57980,,",
+          "gender_id": 57925,
+          "gender_name": "BABY",
+          "class_id": 57980,
+          "class_name": "신생아(0개월~2세)",
+          "category_id": null,
+          "category_name": null
+        },
+        {
+          "path": "57925,57981,,",
+          "gender_id": 57925,
+          "gender_name": "BABY",
+          "class_id": 57981,
+          "class_name": "영유아(6개월~5세)",
+          "category_id": null,
+          "category_name": null
+        }
+      ],
+      "discount_started_on": "2026-12-17",
+      "limited_offer_ends_on": null,
+      "option_limited_discount": false,
+      "lowest_price_krw": 39900,
+      "original_price_krw": 49900,
+      "original_price_source": "price_history",
+      "discount_amount_krw": 10000,
+      "discount_rate": 20
+    },
+    {
       "product_id": "E478577-000",
       "l1_id": "478577",
       "name": "심리스다운파카",
@@ -4027,7 +4388,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
-      "rating_count": 328,
+      "rating_count": 330,
       "image_url": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/478577/item/goods_06_478577_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E478577-000/01?colorDisplayCode=01",
       "sales": true,
@@ -4356,48 +4717,68 @@
       "name": "배기배럴레그진(다리길이75cm)",
       "gender_category": "WOMEN",
       "size_gender": "WOMEN",
-      "price_group": "02",
-      "price_krw": 19900,
-      "base_price_krw": 19900,
-      "promo_price_krw": 19900,
+      "price_group": "00",
+      "price_krw": 49900,
+      "base_price_krw": 49900,
+      "promo_price_krw": 49900,
       "price_flags": [
         {
-          "code": "discount",
-          "name": "2026/11/03부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        },
-        {
-          "code": "colorSizeLimitedPrice",
-          "name": "옵션할인",
+          "code": "limitedOffer",
+          "name": "2026/12/11부터 2026/12/17까지 기간한정가격",
           "type": "price_flag",
           "flag_color": "discount"
         }
       ],
       "representative_color": {
-        "code": "COL04",
-        "display_code": "04",
-        "name": "GRAY",
-        "filter_code": "GRAY"
+        "code": "COL31",
+        "display_code": "31",
+        "name": "BEIGE",
+        "filter_code": "BEIGE"
       },
       "colors": [
         {
-          "code": "COL00",
-          "display_code": "00",
-          "name": "WHITE",
-          "filter_code": "WHITE"
+          "code": "COL31",
+          "display_code": "31",
+          "name": "BEIGE",
+          "filter_code": "BEIGE"
+        },
+        {
+          "code": "COL37",
+          "display_code": "37",
+          "name": "BROWN",
+          "filter_code": "BROWN"
+        },
+        {
+          "code": "COL67",
+          "display_code": "67",
+          "name": "BLUE",
+          "filter_code": "BLUE"
+        },
+        {
+          "code": "COL68",
+          "display_code": "68",
+          "name": "BLUE",
+          "filter_code": "BLUE"
         }
       ],
       "sizes": [
-        "22"
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30"
       ],
-      "available_sizes_count": 1,
+      "available_sizes_count": 9,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 2064,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/479000/item/krgoods_00_479000_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E479000-000/02?colorDisplayCode=04",
+      "rating_count": 2068,
+      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/479000/item/krgoods_31_479000_3x4.jpg",
+      "detail_url": "https://www.uniqlo.com/kr/ko/products/E479000-000/00?colorDisplayCode=31",
       "sales": true,
       "store_stock_only": false,
       "categories": [
@@ -4411,14 +4792,14 @@
           "category_name": null
         }
       ],
-      "discount_started_on": "2026-11-03",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": true,
-      "lowest_price_krw": 19900,
+      "discount_started_on": "2026-12-11",
+      "limited_offer_ends_on": "2026-12-17",
+      "option_limited_discount": false,
+      "lowest_price_krw": 49900,
       "original_price_krw": 59900,
       "original_price_source": "price_history",
-      "discount_amount_krw": 40000,
-      "discount_rate": 67
+      "discount_amount_krw": 10000,
+      "discount_rate": 17
     },
     {
       "product_id": "E479134-000",
@@ -4601,7 +4982,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 239,
+      "rating_count": 240,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/479525/item/krgoods_58_479525_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E479525-000/00?colorDisplayCode=58",
       "sales": true,
@@ -4696,7 +5077,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 123,
+      "rating_count": 124,
       "image_url": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/479538/item/goods_08_479538_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E479538-000/00?colorDisplayCode=08",
       "sales": true,
@@ -4861,10 +5242,9 @@
         }
       ],
       "sizes": [
-        "3XL",
-        "XXL"
+        "3XL"
       ],
-      "available_sizes_count": 2,
+      "available_sizes_count": 1,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.6,
@@ -5095,7 +5475,7 @@
       "name": "워셔블밀라노립니트T(반팔)",
       "gender_category": "MEN",
       "size_gender": "MEN",
-      "price_group": "00",
+      "price_group": "01",
       "price_krw": 29900,
       "base_price_krw": 29900,
       "promo_price_krw": 29900,
@@ -5103,6 +5483,12 @@
         {
           "code": "discount",
           "name": "2026/08/27부터 가격인하",
+          "type": "price_flag",
+          "flag_color": "discount"
+        },
+        {
+          "code": "colorSizeLimitedPrice",
+          "name": "옵션할인",
           "type": "price_flag",
           "flag_color": "discount"
         }
@@ -5132,7 +5518,7 @@
       "rating_average": 4.8,
       "rating_count": 79,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/481004/item/krgoods_01_481004_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E481004-000/00?colorDisplayCode=01",
+      "detail_url": "https://www.uniqlo.com/kr/ko/products/E481004-000/01?colorDisplayCode=01",
       "sales": true,
       "store_stock_only": false,
       "categories": [
@@ -5148,85 +5534,12 @@
       ],
       "discount_started_on": "2026-08-27",
       "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 29900,
+      "option_limited_discount": true,
+      "lowest_price_krw": 12900,
       "original_price_krw": 39900,
       "original_price_source": "price_history",
       "discount_amount_krw": 10000,
       "discount_rate": 25
-    },
-    {
-      "product_id": "E481030-000",
-      "l1_id": "481030",
-      "name": "와이드치노팬츠(다리길이85.5cm·긴기장)",
-      "gender_category": "MEN",
-      "size_gender": "MEN",
-      "price_group": "00",
-      "price_krw": 29900,
-      "base_price_krw": 29900,
-      "promo_price_krw": 29900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/12/15부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL35",
-        "display_code": "35",
-        "name": "BROWN",
-        "filter_code": "BROWN"
-      },
-      "colors": [
-        {
-          "code": "COL35",
-          "display_code": "35",
-          "name": "BROWN",
-          "filter_code": "BROWN"
-        }
-      ],
-      "sizes": [
-        "105"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.7,
-      "rating_count": 134,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/481030/item/krgoods_35_481030_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E481030-000/00?colorDisplayCode=35",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57893,57968,,",
-          "gender_id": 57893,
-          "gender_name": "MEN",
-          "class_id": 57968,
-          "class_name": "팬츠",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57893,107543,,",
-          "gender_id": 57893,
-          "gender_name": "MEN",
-          "class_id": 107543,
-          "class_name": "Special Collaborations",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-12-15",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 29900,
-      "original_price_krw": 49900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 20000,
-      "discount_rate": 40
     },
     {
       "product_id": "E481091-000",
@@ -5393,88 +5706,6 @@
       "discount_rate": 60
     },
     {
-      "product_id": "E481249-000",
-      "l1_id": "481249",
-      "name": "스웨트와이드팬츠(다리길이75~78cm·긴기장)",
-      "gender_category": "WOMEN",
-      "size_gender": "WOMEN",
-      "price_group": "00",
-      "price_krw": 19900,
-      "base_price_krw": 19900,
-      "promo_price_krw": 19900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/11/17부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL09",
-        "display_code": "09",
-        "name": "BLACK",
-        "filter_code": "BLACK"
-      },
-      "colors": [
-        {
-          "code": "COL03",
-          "display_code": "03",
-          "name": "GRAY",
-          "filter_code": "GRAY"
-        }
-      ],
-      "sizes": [
-        "S"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.4,
-      "rating_count": 53,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/481249/item/krgoods_03_481249_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E481249-000/00?colorDisplayCode=09",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,57959,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 57959,
-          "class_name": "티셔츠 & 스웨트셔츠 & 후리스",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57892,57960,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 57960,
-          "class_name": "팬츠",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57892,57962,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 57962,
-          "class_name": "스포츠 유틸리티 웨어",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-11-17",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 19900,
-      "original_price_krw": 39900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 20000,
-      "discount_rate": 50
-    },
-    {
       "product_id": "E481380-000",
       "l1_id": "481380",
       "name": "GIRLS히트텍하이삭스2P",
@@ -5558,76 +5789,6 @@
       "discount_rate": 20
     },
     {
-      "product_id": "E481660-000",
-      "l1_id": "481660",
-      "name": "홀리스벨트",
-      "gender_category": "WOMEN",
-      "size_gender": "WOMEN",
-      "price_group": "01",
-      "price_krw": 19900,
-      "base_price_krw": 19900,
-      "promo_price_krw": 19900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/11/24부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        },
-        {
-          "code": "colorSizeLimitedPrice",
-          "name": "옵션할인",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL09",
-        "display_code": "09",
-        "name": "BLACK",
-        "filter_code": "BLACK"
-      },
-      "colors": [
-        {
-          "code": "COL09",
-          "display_code": "09",
-          "name": "BLACK",
-          "filter_code": "BLACK"
-        }
-      ],
-      "sizes": [
-        "M"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.9,
-      "rating_count": 14,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/481660/item/goods_09_481660_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E481660-000/01?colorDisplayCode=09",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,57965,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 57965,
-          "class_name": "액세서리",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-11-24",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": true,
-      "lowest_price_krw": 19900,
-      "original_price_krw": 39900,
-      "original_price_source": "regular_price",
-      "discount_amount_krw": 20000,
-      "discount_rate": 50
-    },
-    {
       "product_id": "E481731-000",
       "l1_id": "481731",
       "name": "밀라노립풀집가디건",
@@ -5667,11 +5828,10 @@
       ],
       "sizes": [
         "3XL",
-        "L",
         "M",
         "XXL"
       ],
-      "available_sizes_count": 4,
+      "available_sizes_count": 3,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
@@ -5820,10 +5980,9 @@
         }
       ],
       "sizes": [
-        "140(10-11세)",
-        "160(13세-)"
+        "140(10-11세)"
       ],
-      "available_sizes_count": 2,
+      "available_sizes_count": 1,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.5,
@@ -6215,12 +6374,6 @@
       },
       "colors": [
         {
-          "code": "COL52",
-          "display_code": "52",
-          "name": "GREEN",
-          "filter_code": "GREEN"
-        },
-        {
           "code": "COL64",
           "display_code": "64",
           "name": "BLUE",
@@ -6235,7 +6388,7 @@
       "availability_label": "판매중",
       "rating_average": 4.7,
       "rating_count": 20,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/482172/item/krgoods_52_482172_3x4.jpg",
+      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/482172/item/krgoods_64_482172_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E482172-000/00?colorDisplayCode=52",
       "sales": true,
       "store_stock_only": false,
@@ -6525,12 +6678,10 @@
       ],
       "sizes": [
         "22",
-        "23",
-        "24",
         "29",
         "30"
       ],
-      "available_sizes_count": 5,
+      "available_sizes_count": 3,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
@@ -6637,92 +6788,6 @@
       "original_price_source": "regular_price",
       "discount_amount_krw": 27000,
       "discount_rate": 68
-    },
-    {
-      "product_id": "E482321-000",
-      "l1_id": "482321",
-      "name": "3D니트크루넥스웨터(워셔블)",
-      "gender_category": "UNISEX",
-      "size_gender": "MEN",
-      "price_group": "01",
-      "price_krw": 29900,
-      "base_price_krw": 29900,
-      "promo_price_krw": 29900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/12/15부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        },
-        {
-          "code": "colorSizeLimitedPrice",
-          "name": "옵션할인",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL27",
-        "display_code": "27",
-        "name": "ORANGE",
-        "filter_code": "ORANGE"
-      },
-      "colors": [
-        {
-          "code": "COL27",
-          "display_code": "27",
-          "name": "ORANGE",
-          "filter_code": "ORANGE"
-        },
-        {
-          "code": "COL57",
-          "display_code": "57",
-          "name": "OLIVE",
-          "filter_code": "GREEN"
-        }
-      ],
-      "sizes": [
-        "M",
-        "S"
-      ],
-      "available_sizes_count": 2,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.8,
-      "rating_count": 74,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/482321/item/krgoods_27_482321_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E482321-000/01?colorDisplayCode=27",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,95353,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 95353,
-          "class_name": "니트 & 가디건",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57893,95355,,",
-          "gender_id": 57893,
-          "gender_name": "MEN",
-          "class_id": 95355,
-          "class_name": "니트 & 가디건",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-12-15",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": true,
-      "lowest_price_krw": 29900,
-      "original_price_krw": 49900,
-      "original_price_source": "regular_price",
-      "discount_amount_krw": 20000,
-      "discount_rate": 40
     },
     {
       "product_id": "E482770-000",
@@ -6834,10 +6899,7 @@
         }
       ],
       "sizes": [
-        "28",
-        "31",
         "32",
-        "33",
         "34",
         "35",
         "36",
@@ -6845,11 +6907,11 @@
         "40",
         "42"
       ],
-      "available_sizes_count": 10,
+      "available_sizes_count": 7,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 188,
+      "rating_count": 189,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/482868/item/krgoods_08_482868_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E482868-000/00?colorDisplayCode=08",
       "sales": true,
@@ -6873,88 +6935,6 @@
       "original_price_source": "price_history",
       "discount_amount_krw": 30000,
       "discount_rate": 50
-    },
-    {
-      "product_id": "E482883-000",
-      "l1_id": "482883",
-      "name": "와이드카고팬츠",
-      "gender_category": "UNISEX",
-      "size_gender": "MEN",
-      "price_group": "00",
-      "price_krw": 19900,
-      "base_price_krw": 19900,
-      "promo_price_krw": 19900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/11/24부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL39",
-        "display_code": "39",
-        "name": "DARK BROWN",
-        "filter_code": "BROWN"
-      },
-      "colors": [
-        {
-          "code": "COL09",
-          "display_code": "09",
-          "name": "BLACK",
-          "filter_code": "BLACK"
-        }
-      ],
-      "sizes": [
-        "L"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.8,
-      "rating_count": 293,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/482883/item/krgoods_09_482883_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E482883-000/00?colorDisplayCode=39",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,107542,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 107542,
-          "class_name": "Special Collaborations",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57893,57968,,",
-          "gender_id": 57893,
-          "gender_name": "MEN",
-          "class_id": 57968,
-          "class_name": "팬츠",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57893,107543,,",
-          "gender_id": 57893,
-          "gender_name": "MEN",
-          "class_id": 107543,
-          "class_name": "Special Collaborations",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-11-24",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 19900,
-      "original_price_krw": 49900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 30000,
-      "discount_rate": 60
     },
     {
       "product_id": "E483285-000",
@@ -7025,7 +7005,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 190,
+      "rating_count": 191,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/483285/item/krgoods_03_483285_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E483285-000/00?colorDisplayCode=03",
       "sales": true,
@@ -8188,79 +8168,6 @@
       "discount_rate": 68
     },
     {
-      "product_id": "E484245-000",
-      "l1_id": "484245",
-      "name": "데님셔츠",
-      "gender_category": "UNISEX",
-      "size_gender": "MEN",
-      "price_group": "00",
-      "price_krw": 29900,
-      "base_price_krw": 29900,
-      "promo_price_krw": 29900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/11/17부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL65",
-        "display_code": "65",
-        "name": "BLUE",
-        "filter_code": "BLUE"
-      },
-      "colors": [
-        {
-          "code": "COL68",
-          "display_code": "68",
-          "name": "BLUE",
-          "filter_code": "BLUE"
-        }
-      ],
-      "sizes": [
-        "XL"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.8,
-      "rating_count": 113,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/484245/item/krgoods_68_484245_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E484245-000/00?colorDisplayCode=65",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,95354,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 95354,
-          "class_name": "셔츠 & 블라우스",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57893,95356,,",
-          "gender_id": 57893,
-          "gender_name": "MEN",
-          "class_id": 95356,
-          "class_name": "셔츠",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-11-17",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 29900,
-      "original_price_krw": 49900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 20000,
-      "discount_rate": 40
-    },
-    {
       "product_id": "E484249-000",
       "l1_id": "484249",
       "name": "집업블루종",
@@ -8307,7 +8214,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
-      "rating_count": 152,
+      "rating_count": 153,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/484249/item/krgoods_67_484249_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E484249-000/00?colorDisplayCode=67",
       "sales": true,
@@ -8368,23 +8275,15 @@
           "display_code": "01",
           "name": "OFF WHITE",
           "filter_code": "WHITE"
-        },
-        {
-          "code": "COL69",
-          "display_code": "69",
-          "name": "NAVY",
-          "filter_code": "BLUE"
         }
       ],
       "sizes": [
         "23",
         "23.5",
         "24.5",
-        "25",
-        "25.5",
-        "26.5"
+        "25"
       ],
-      "available_sizes_count": 6,
+      "available_sizes_count": 4,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.5,
@@ -8461,7 +8360,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 46,
+      "rating_count": 45,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/484598/item/krgoods_10_484598_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E484598-000/00?colorDisplayCode=10",
       "sales": true,
@@ -8646,14 +8545,14 @@
       "name": "배기배럴레그진(다리길이80cm·긴기장)",
       "gender_category": "UNISEX",
       "size_gender": "WOMEN",
-      "price_group": "02",
-      "price_krw": 19900,
-      "base_price_krw": 19900,
-      "promo_price_krw": 19900,
+      "price_group": "01",
+      "price_krw": 29900,
+      "base_price_krw": 29900,
+      "promo_price_krw": 29900,
       "price_flags": [
         {
           "code": "discount",
-          "name": "2026/11/03부터 가격인하",
+          "name": "2026/12/15부터 가격인하",
           "type": "price_flag",
           "flag_color": "discount"
         },
@@ -8665,36 +8564,32 @@
         }
       ],
       "representative_color": {
-        "code": "COL04",
-        "display_code": "04",
-        "name": "GRAY",
-        "filter_code": "GRAY"
+        "code": "COL67",
+        "display_code": "67",
+        "name": "BLUE",
+        "filter_code": "BLUE"
       },
       "colors": [
         {
-          "code": "COL04",
-          "display_code": "04",
-          "name": "GRAY",
-          "filter_code": "GRAY"
-        },
-        {
-          "code": "COL00",
-          "display_code": "00",
-          "name": "WHITE",
-          "filter_code": "WHITE"
+          "code": "COL67",
+          "display_code": "67",
+          "name": "BLUE",
+          "filter_code": "BLUE"
         }
       ],
       "sizes": [
         "23",
-        "26"
+        "24",
+        "27",
+        "28"
       ],
-      "available_sizes_count": 2,
+      "available_sizes_count": 4,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
       "rating_count": 107,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/484807/item/krgoods_04_484807_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E484807-000/02?colorDisplayCode=04",
+      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/484807/item/krgoods_67_484807_3x4.jpg",
+      "detail_url": "https://www.uniqlo.com/kr/ko/products/E484807-000/01?colorDisplayCode=67",
       "sales": true,
       "store_stock_only": false,
       "categories": [
@@ -8717,14 +8612,14 @@
           "category_name": null
         }
       ],
-      "discount_started_on": "2026-11-03",
+      "discount_started_on": "2026-12-15",
       "limited_offer_ends_on": null,
       "option_limited_discount": true,
       "lowest_price_krw": 19900,
       "original_price_krw": 59900,
       "original_price_source": "price_history",
-      "discount_amount_krw": 40000,
-      "discount_rate": 67
+      "discount_amount_krw": 30000,
+      "discount_rate": 50
     },
     {
       "product_id": "E484807-001",
@@ -9072,10 +8967,9 @@
       ],
       "sizes": [
         "3XL",
-        "4XL",
         "XXL"
       ],
-      "available_sizes_count": 3,
+      "available_sizes_count": 2,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
@@ -9397,11 +9291,10 @@
         "L",
         "M",
         "S",
-        "XL",
         "XS",
         "XXL"
       ],
-      "available_sizes_count": 7,
+      "available_sizes_count": 6,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.9,
@@ -9549,18 +9442,12 @@
         }
       ],
       "representative_color": {
-        "code": "COL08",
-        "display_code": "08",
-        "name": "DARK GRAY",
-        "filter_code": "GRAY"
+        "code": "COL01",
+        "display_code": "01",
+        "name": "OFF WHITE",
+        "filter_code": "WHITE"
       },
       "colors": [
-        {
-          "code": "COL08",
-          "display_code": "08",
-          "name": "DARK GRAY",
-          "filter_code": "GRAY"
-        },
         {
           "code": "COL01",
           "display_code": "01",
@@ -9571,6 +9458,12 @@
           "code": "COL02",
           "display_code": "02",
           "name": "LIGHT GRAY",
+          "filter_code": "GRAY"
+        },
+        {
+          "code": "COL08",
+          "display_code": "08",
+          "name": "DARK GRAY",
           "filter_code": "GRAY"
         },
         {
@@ -9606,8 +9499,8 @@
       "availability_label": "판매중",
       "rating_average": 4.8,
       "rating_count": 41,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/485340/item/krgoods_08_485340_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E485340-000/00?colorDisplayCode=08",
+      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/485340/item/krgoods_01_485340_3x4.jpg",
+      "detail_url": "https://www.uniqlo.com/kr/ko/products/E485340-000/00?colorDisplayCode=01",
       "sales": true,
       "store_stock_only": false,
       "categories": [
@@ -10190,7 +10083,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.9,
-      "rating_count": 114,
+      "rating_count": 115,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486080/item/krgoods_30_486080_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E486080-000/00?colorDisplayCode=30",
       "sales": true,
@@ -10301,7 +10194,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
-      "rating_count": 70,
+      "rating_count": 71,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486086/item/krgoods_41_486086_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E486086-000/01?colorDisplayCode=41",
       "sales": true,
@@ -10502,7 +10395,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
-      "rating_count": 165,
+      "rating_count": 167,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486095/item/krgoods_35_486095_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E486095-000/01?colorDisplayCode=35",
       "sales": true,
@@ -10719,7 +10612,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
-      "rating_count": 27,
+      "rating_count": 28,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486107/item/krgoods_04_486107_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E486107-000/00?colorDisplayCode=04",
       "sales": true,
@@ -10825,8 +10718,8 @@
       "available_sizes_count": 8,
       "availability_status": "available",
       "availability_label": "판매중",
-      "rating_average": 4.2,
-      "rating_count": 4,
+      "rating_average": 4.4,
+      "rating_count": 5,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486108/item/krgoods_08_486108_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E486108-000/00?colorDisplayCode=08",
       "sales": true,
@@ -11029,10 +10922,9 @@
         "L",
         "M",
         "S",
-        "XS",
-        "XXL"
+        "XS"
       ],
-      "available_sizes_count": 7,
+      "available_sizes_count": 6,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.9,
@@ -11152,7 +11044,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 45,
+      "rating_count": 46,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486119/item/krgoods_18_486119_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E486119-000/01?colorDisplayCode=18",
       "sales": true,
@@ -11237,7 +11129,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.9,
-      "rating_count": 21,
+      "rating_count": 22,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486120/item/krgoods_08_486120_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E486120-000/01?colorDisplayCode=08",
       "sales": true,
@@ -11449,7 +11341,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 36,
+      "rating_count": 37,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486129/item/krgoods_17_486129_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E486129-000/01?colorDisplayCode=17",
       "sales": true,
@@ -11543,7 +11435,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.6,
-      "rating_count": 42,
+      "rating_count": 43,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486171/item/krgoods_69_486171_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E486171-000/00?colorDisplayCode=69",
       "sales": true,
@@ -11925,10 +11817,9 @@
       ],
       "sizes": [
         "70(6-12개월)",
-        "80(12-18개월)",
         "90(18-24개월)"
       ],
-      "available_sizes_count": 3,
+      "available_sizes_count": 2,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
@@ -12190,11 +12081,9 @@
         }
       ],
       "sizes": [
-        "70(6-12개월)",
-        "80(12-18개월)",
         "90(18-24개월)"
       ],
-      "available_sizes_count": 3,
+      "available_sizes_count": 1,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 5,
@@ -12334,7 +12223,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 5,
-      "rating_count": 9,
+      "rating_count": 10,
       "image_url": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/486412/item/goods_69_486412_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E486412-000/00?colorDisplayCode=69",
       "sales": true,
@@ -12367,6 +12256,168 @@
       "original_price_source": "price_history",
       "discount_amount_krw": 2000,
       "discount_rate": 13
+    },
+    {
+      "product_id": "E486416-000",
+      "l1_id": "486416",
+      "name": "BT PUFFTECH워셔블파카",
+      "gender_category": "BABY",
+      "size_gender": "BABY",
+      "price_group": "00",
+      "price_krw": 39900,
+      "base_price_krw": 39900,
+      "promo_price_krw": 39900,
+      "price_flags": [
+        {
+          "code": "discount",
+          "name": "2026/12/17부터 가격인하",
+          "type": "price_flag",
+          "flag_color": "discount"
+        }
+      ],
+      "representative_color": {
+        "code": "COL30",
+        "display_code": "30",
+        "name": "NATURAL",
+        "filter_code": "BEIGE"
+      },
+      "colors": [
+        {
+          "code": "COL30",
+          "display_code": "30",
+          "name": "NATURAL",
+          "filter_code": "BEIGE"
+        },
+        {
+          "code": "COL15",
+          "display_code": "15",
+          "name": "RED",
+          "filter_code": "RED"
+        }
+      ],
+      "sizes": [
+        "100(24-36개월)",
+        "80(12-18개월)",
+        "90(18-24개월)"
+      ],
+      "available_sizes_count": 3,
+      "availability_status": "available",
+      "availability_label": "판매중",
+      "rating_average": 5,
+      "rating_count": 5,
+      "image_url": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/486416/item/goods_30_486416_3x4.jpg",
+      "detail_url": "https://www.uniqlo.com/kr/ko/products/E486416-000/00?colorDisplayCode=30",
+      "sales": true,
+      "store_stock_only": false,
+      "categories": [
+        {
+          "path": "57925,57980,,",
+          "gender_id": 57925,
+          "gender_name": "BABY",
+          "class_id": 57980,
+          "class_name": "신생아(0개월~2세)",
+          "category_id": null,
+          "category_name": null
+        },
+        {
+          "path": "57925,57981,,",
+          "gender_id": 57925,
+          "gender_name": "BABY",
+          "class_id": 57981,
+          "class_name": "영유아(6개월~5세)",
+          "category_id": null,
+          "category_name": null
+        }
+      ],
+      "discount_started_on": "2026-12-17",
+      "limited_offer_ends_on": null,
+      "option_limited_discount": false,
+      "lowest_price_krw": 39900,
+      "original_price_krw": 49900,
+      "original_price_source": "price_history",
+      "discount_amount_krw": 10000,
+      "discount_rate": 20
+    },
+    {
+      "product_id": "E486417-000",
+      "l1_id": "486417",
+      "name": "BT PUFFTECH워셔블파카(프린트)",
+      "gender_category": "BABY",
+      "size_gender": "BABY",
+      "price_group": "00",
+      "price_krw": 39900,
+      "base_price_krw": 39900,
+      "promo_price_krw": 39900,
+      "price_flags": [
+        {
+          "code": "discount",
+          "name": "2026/12/17부터 가격인하",
+          "type": "price_flag",
+          "flag_color": "discount"
+        }
+      ],
+      "representative_color": {
+        "code": "COL69",
+        "display_code": "69",
+        "name": "NAVY",
+        "filter_code": "BLUE"
+      },
+      "colors": [
+        {
+          "code": "COL69",
+          "display_code": "69",
+          "name": "NAVY",
+          "filter_code": "BLUE"
+        },
+        {
+          "code": "COL01",
+          "display_code": "01",
+          "name": "OFF WHITE",
+          "filter_code": "WHITE"
+        }
+      ],
+      "sizes": [
+        "100(24-36개월)",
+        "80(12-18개월)",
+        "90(18-24개월)"
+      ],
+      "available_sizes_count": 3,
+      "availability_status": "available",
+      "availability_label": "판매중",
+      "rating_average": 5,
+      "rating_count": 12,
+      "image_url": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/486417/item/goods_69_486417_3x4.jpg",
+      "detail_url": "https://www.uniqlo.com/kr/ko/products/E486417-000/00?colorDisplayCode=69",
+      "sales": true,
+      "store_stock_only": false,
+      "categories": [
+        {
+          "path": "57925,57980,,",
+          "gender_id": 57925,
+          "gender_name": "BABY",
+          "class_id": 57980,
+          "class_name": "신생아(0개월~2세)",
+          "category_id": null,
+          "category_name": null
+        },
+        {
+          "path": "57925,57981,,",
+          "gender_id": 57925,
+          "gender_name": "BABY",
+          "class_id": 57981,
+          "class_name": "영유아(6개월~5세)",
+          "category_id": null,
+          "category_name": null
+        }
+      ],
+      "discount_started_on": "2026-12-17",
+      "limited_offer_ends_on": null,
+      "option_limited_discount": false,
+      "lowest_price_krw": 39900,
+      "original_price_krw": 49900,
+      "original_price_source": "price_history",
+      "discount_amount_krw": 10000,
+      "discount_rate": 20
     },
     {
       "product_id": "E486443-000",
@@ -12732,6 +12783,12 @@
           "filter_code": "WHITE"
         },
         {
+          "code": "COL18",
+          "display_code": "18",
+          "name": "WINE",
+          "filter_code": "RED"
+        },
+        {
           "code": "COL34",
           "display_code": "34",
           "name": "BROWN",
@@ -13079,7 +13136,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
-      "rating_count": 9,
+      "rating_count": 10,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486596/item/krgoods_26_486596_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E486596-000/00?colorDisplayCode=26",
       "sales": true,
@@ -13530,14 +13587,13 @@
         "4XL",
         "L",
         "M",
-        "S",
         "XXL"
       ],
-      "available_sizes_count": 6,
+      "available_sizes_count": 5,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 72,
+      "rating_count": 73,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486610/item/krgoods_07_486610_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E486610-000/01?colorDisplayCode=07",
       "sales": true,
@@ -13947,7 +14003,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
-      "rating_count": 30,
+      "rating_count": 32,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486624/item/krgoods_09_486624_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E486624-000/00?colorDisplayCode=09",
       "sales": true,
@@ -14024,8 +14080,8 @@
       "available_sizes_count": 6,
       "availability_status": "available",
       "availability_label": "판매중",
-      "rating_average": 4.6,
-      "rating_count": 13,
+      "rating_average": 4.5,
+      "rating_count": 14,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486629/item/krgoods_68_486629_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E486629-000/00?colorDisplayCode=68",
       "sales": true,
@@ -14135,77 +14191,6 @@
       "discount_rate": 25
     },
     {
-      "product_id": "E486646-000",
-      "l1_id": "486646",
-      "name": "KIDS플란넬체크셔츠C",
-      "gender_category": "KIDS",
-      "size_gender": "KIDS",
-      "price_group": "00",
-      "price_krw": 9900,
-      "base_price_krw": 9900,
-      "promo_price_krw": 9900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/11/24부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL55",
-        "display_code": "55",
-        "name": "GREEN",
-        "filter_code": "GREEN"
-      },
-      "colors": [
-        {
-          "code": "COL55",
-          "display_code": "55",
-          "name": "GREEN",
-          "filter_code": "GREEN"
-        },
-        {
-          "code": "COL65",
-          "display_code": "65",
-          "name": "BLUE",
-          "filter_code": "BLUE"
-        }
-      ],
-      "sizes": [
-        "140(10-11세)",
-        "150(12-13세)"
-      ],
-      "available_sizes_count": 2,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 5,
-      "rating_count": 5,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486646/item/krgoods_55_486646_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E486646-000/00?colorDisplayCode=55",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57894,100066,,",
-          "gender_id": 57894,
-          "gender_name": "KIDS",
-          "class_id": 100066,
-          "class_name": "니트 & 셔츠",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-11-24",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 9900,
-      "original_price_krw": 29900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 20000,
-      "discount_rate": 67
-    },
-    {
       "product_id": "E486660-000",
       "l1_id": "486660",
       "name": "KIDS후리스풀집재킷",
@@ -14267,7 +14252,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.9,
-      "rating_count": 18,
+      "rating_count": 19,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486660/item/krgoods_30_486660_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E486660-000/00?colorDisplayCode=30",
       "sales": true,
@@ -15292,12 +15277,6 @@
           "filter_code": "WHITE"
         },
         {
-          "code": "COL07",
-          "display_code": "07",
-          "name": "GRAY",
-          "filter_code": "GRAY"
-        },
-        {
           "code": "COL10",
           "display_code": "10",
           "name": "PINK",
@@ -15329,10 +15308,9 @@
         }
       ],
       "sizes": [
-        "L",
-        "M"
+        "L"
       ],
-      "available_sizes_count": 2,
+      "available_sizes_count": 1,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 5,
@@ -15371,79 +15349,6 @@
       "discount_rate": 20
     },
     {
-      "product_id": "E486769-000",
-      "l1_id": "486769",
-      "name": "레이스업슈즈",
-      "gender_category": "UNISEX",
-      "size_gender": "WOMEN",
-      "price_group": "00",
-      "price_krw": 29900,
-      "base_price_krw": 29900,
-      "promo_price_krw": 29900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/11/10부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL09",
-        "display_code": "09",
-        "name": "BLACK",
-        "filter_code": "BLACK"
-      },
-      "colors": [
-        {
-          "code": "COL09",
-          "display_code": "09",
-          "name": "BLACK",
-          "filter_code": "BLACK"
-        }
-      ],
-      "sizes": [
-        "25.5"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.7,
-      "rating_count": 30,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/486769/item/goods_09_486769_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E486769-000/00?colorDisplayCode=09",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,57965,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 57965,
-          "class_name": "액세서리",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57893,57972,,",
-          "gender_id": 57893,
-          "gender_name": "MEN",
-          "class_id": 57972,
-          "class_name": "액세서리",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-11-10",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 29900,
-      "original_price_krw": 59900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 30000,
-      "discount_rate": 50
-    },
-    {
       "product_id": "E486770-000",
       "l1_id": "486770",
       "name": "부츠",
@@ -15476,11 +15381,10 @@
         }
       ],
       "sizes": [
-        "22.5",
         "23",
         "23.5"
       ],
-      "available_sizes_count": 3,
+      "available_sizes_count": 2,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
@@ -15508,76 +15412,6 @@
       "original_price_source": "price_history",
       "discount_amount_krw": 40000,
       "discount_rate": 44
-    },
-    {
-      "product_id": "E486771-000",
-      "l1_id": "486771",
-      "name": "2WAY원핸들백",
-      "gender_category": "WOMEN",
-      "size_gender": "WOMEN",
-      "price_group": "00",
-      "price_krw": 12900,
-      "base_price_krw": 12900,
-      "promo_price_krw": 12900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/11/03부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL09",
-        "display_code": "09",
-        "name": "BLACK",
-        "filter_code": "BLACK"
-      },
-      "colors": [
-        {
-          "code": "COL09",
-          "display_code": "09",
-          "name": "BLACK",
-          "filter_code": "BLACK"
-        },
-        {
-          "code": "COL32",
-          "display_code": "32",
-          "name": "BEIGE",
-          "filter_code": "BEIGE"
-        }
-      ],
-      "sizes": [
-        "FREE"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.8,
-      "rating_count": 91,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/486771/item/goods_09_486771_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E486771-000/00?colorDisplayCode=09",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,57965,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 57965,
-          "class_name": "액세서리",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-11-03",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 12900,
-      "original_price_krw": 29900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 17000,
-      "discount_rate": 57
     },
     {
       "product_id": "E486816-000",
@@ -15618,14 +15452,13 @@
         }
       ],
       "sizes": [
-        "XL",
         "XXL"
       ],
-      "available_sizes_count": 2,
+      "available_sizes_count": 1,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 46,
+      "rating_count": 48,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486816/item/krgoods_09_486816_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E486816-000/00?colorDisplayCode=09",
       "sales": true,
@@ -15762,88 +15595,6 @@
       "original_price_source": "price_history",
       "discount_amount_krw": 60000,
       "discount_rate": 60
-    },
-    {
-      "product_id": "E486818-000",
-      "l1_id": "486818",
-      "name": "울블렌드쇼트코트",
-      "gender_category": "UNISEX",
-      "size_gender": "MEN",
-      "price_group": "00",
-      "price_krw": 79900,
-      "base_price_krw": 79900,
-      "promo_price_krw": 79900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/10/27부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL09",
-        "display_code": "09",
-        "name": "BLACK",
-        "filter_code": "BLACK"
-      },
-      "colors": [
-        {
-          "code": "COL09",
-          "display_code": "09",
-          "name": "BLACK",
-          "filter_code": "BLACK"
-        }
-      ],
-      "sizes": [
-        "L"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.6,
-      "rating_count": 22,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486818/item/krgoods_09_486818_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E486818-000/00?colorDisplayCode=09",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,107542,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 107542,
-          "class_name": "Special Collaborations",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57893,57966,,",
-          "gender_id": 57893,
-          "gender_name": "MEN",
-          "class_id": 57966,
-          "class_name": "아우터",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57893,107543,,",
-          "gender_id": 57893,
-          "gender_name": "MEN",
-          "class_id": 107543,
-          "class_name": "Special Collaborations",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-10-27",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 79900,
-      "original_price_krw": 129000,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 49100,
-      "discount_rate": 38
     },
     {
       "product_id": "E486821-000",
@@ -16083,10 +15834,9 @@
         "3XL",
         "4XL",
         "L",
-        "S",
-        "XL"
+        "S"
       ],
-      "available_sizes_count": 5,
+      "available_sizes_count": 4,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.5,
@@ -16874,79 +16624,6 @@
       "discount_rate": 40
     },
     {
-      "product_id": "E486992-000",
-      "l1_id": "486992",
-      "name": "GIRLS립크루넥T(긴팔)",
-      "gender_category": "KIDS",
-      "size_gender": "KIDS",
-      "price_group": "00",
-      "price_krw": 12900,
-      "base_price_krw": 12900,
-      "promo_price_krw": 12900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/11/03부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL11",
-        "display_code": "11",
-        "name": "PINK",
-        "filter_code": "PINK"
-      },
-      "colors": [
-        {
-          "code": "COL11",
-          "display_code": "11",
-          "name": "PINK",
-          "filter_code": "PINK"
-        }
-      ],
-      "sizes": [
-        "160(13세-)"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.8,
-      "rating_count": 11,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486992/item/krgoods_11_486992_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E486992-000/00?colorDisplayCode=11",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57894,150160,,",
-          "gender_id": 57894,
-          "gender_name": "KIDS",
-          "class_id": 150160,
-          "class_name": "여아",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57894,57974,,",
-          "gender_id": 57894,
-          "gender_name": "KIDS",
-          "class_id": 57974,
-          "class_name": "티셔츠 & 스웨트셔츠 & 후리스",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-11-03",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 12900,
-      "original_price_krw": 19900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 7000,
-      "discount_rate": 35
-    },
-    {
       "product_id": "E487028-000",
       "l1_id": "487028",
       "name": "코튼저지쇼츠(저스트웨이스트)플라워A",
@@ -17465,14 +17142,13 @@
         }
       ],
       "sizes": [
-        "3XL",
-        "S"
+        "3XL"
       ],
-      "available_sizes_count": 2,
+      "available_sizes_count": 1,
       "availability_status": "available",
       "availability_label": "판매중",
-      "rating_average": 4.5,
-      "rating_count": 7,
+      "rating_average": 4.6,
+      "rating_count": 9,
       "image_url": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/487048/item/goods_01_487048_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E487048-000/00?colorDisplayCode=01",
       "sales": true,
@@ -17707,11 +17383,10 @@
       ],
       "sizes": [
         "3XL",
-        "L",
         "XL",
         "XXL"
       ],
-      "available_sizes_count": 4,
+      "available_sizes_count": 3,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.3,
@@ -17928,7 +17603,7 @@
       "name": "크롭스퀘어넥탱크탑",
       "gender_category": "WOMEN",
       "size_gender": "WOMEN",
-      "price_group": "01",
+      "price_group": "02",
       "price_krw": 9900,
       "base_price_krw": 9900,
       "promo_price_krw": 9900,
@@ -17981,7 +17656,7 @@
       "rating_average": 4.2,
       "rating_count": 5,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487119/item/krgoods_68_487119_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E487119-000/01?colorDisplayCode=68",
+      "detail_url": "https://www.uniqlo.com/kr/ko/products/E487119-000/02?colorDisplayCode=68",
       "sales": true,
       "store_stock_only": false,
       "categories": [
@@ -18063,13 +17738,12 @@
       "sizes": [
         "3XL",
         "L",
-        "M",
         "S",
         "XL",
         "XS",
         "XXL"
       ],
-      "available_sizes_count": 7,
+      "available_sizes_count": 6,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
@@ -18165,10 +17839,9 @@
         "35",
         "36",
         "38",
-        "40",
         "42"
       ],
-      "available_sizes_count": 12,
+      "available_sizes_count": 11,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
@@ -18245,10 +17918,9 @@
         }
       ],
       "sizes": [
-        "100",
-        "95"
+        "100"
       ],
-      "available_sizes_count": 2,
+      "available_sizes_count": 1,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.3,
@@ -18419,7 +18091,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.3,
-      "rating_count": 33,
+      "rating_count": 34,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487240/item/krgoods_09_487240_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E487240-000/00?colorDisplayCode=09",
       "sales": true,
@@ -18672,8 +18344,8 @@
       "available_sizes_count": 7,
       "availability_status": "available",
       "availability_label": "판매중",
-      "rating_average": 4.9,
-      "rating_count": 51,
+      "rating_average": 4.8,
+      "rating_count": 52,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487257/item/krgoods_38_487257_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E487257-000/00?colorDisplayCode=38",
       "sales": true,
@@ -18854,7 +18526,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 151,
+      "rating_count": 152,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487261/item/krgoods_09_487261_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E487261-000/00?colorDisplayCode=09",
       "sales": true,
@@ -18914,12 +18586,6 @@
       },
       "colors": [
         {
-          "code": "COL09",
-          "display_code": "09",
-          "name": "BLACK",
-          "filter_code": "BLACK"
-        },
-        {
           "code": "COL33",
           "display_code": "33",
           "name": "KHAKI",
@@ -18930,27 +18596,20 @@
           "display_code": "36",
           "name": "BROWN",
           "filter_code": "BROWN"
-        },
-        {
-          "code": "COL58",
-          "display_code": "58",
-          "name": "DARK GREEN",
-          "filter_code": "GREEN"
         }
       ],
       "sizes": [
         "3XL",
         "L",
-        "M",
         "XL",
         "XXL"
       ],
-      "available_sizes_count": 5,
+      "available_sizes_count": 4,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
       "rating_count": 35,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487263/item/krgoods_09_487263_3x4.jpg",
+      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487263/item/krgoods_33_487263_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E487263-000/00?colorDisplayCode=09",
       "sales": true,
       "store_stock_only": false,
@@ -19004,20 +18663,12 @@
           "display_code": "34",
           "name": "BROWN",
           "filter_code": "BROWN"
-        },
-        {
-          "code": "COL09",
-          "display_code": "09",
-          "name": "BLACK",
-          "filter_code": "BLACK"
         }
       ],
       "sizes": [
-        "M",
-        "XL",
         "XS"
       ],
-      "available_sizes_count": 3,
+      "available_sizes_count": 1,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 5,
@@ -19214,6 +18865,109 @@
       "discount_rate": 13
     },
     {
+      "product_id": "E487348-000",
+      "l1_id": "487348",
+      "name": "PUFFTECH베스트",
+      "gender_category": "UNISEX",
+      "size_gender": "MEN",
+      "price_group": "00",
+      "price_krw": 59900,
+      "base_price_krw": 59900,
+      "promo_price_krw": 59900,
+      "price_flags": [
+        {
+          "code": "discount",
+          "name": "2026/12/17부터 가격인하",
+          "type": "price_flag",
+          "flag_color": "discount"
+        }
+      ],
+      "representative_color": {
+        "code": "COL69",
+        "display_code": "69",
+        "name": "NAVY",
+        "filter_code": "BLUE"
+      },
+      "colors": [
+        {
+          "code": "COL69",
+          "display_code": "69",
+          "name": "NAVY",
+          "filter_code": "BLUE"
+        },
+        {
+          "code": "COL09",
+          "display_code": "09",
+          "name": "BLACK",
+          "filter_code": "BLACK"
+        },
+        {
+          "code": "COL32",
+          "display_code": "32",
+          "name": "BEIGE",
+          "filter_code": "BEIGE"
+        },
+        {
+          "code": "COL45",
+          "display_code": "45",
+          "name": "YELLOW",
+          "filter_code": "YELLOW"
+        },
+        {
+          "code": "COL56",
+          "display_code": "56",
+          "name": "OLIVE",
+          "filter_code": "GREEN"
+        }
+      ],
+      "sizes": [
+        "3XL",
+        "4XL",
+        "L",
+        "M",
+        "S",
+        "XL",
+        "XXL"
+      ],
+      "available_sizes_count": 7,
+      "availability_status": "available",
+      "availability_label": "판매중",
+      "rating_average": 4.7,
+      "rating_count": 33,
+      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487348/item/krgoods_69_487348_3x4.jpg",
+      "detail_url": "https://www.uniqlo.com/kr/ko/products/E487348-000/00?colorDisplayCode=69",
+      "sales": true,
+      "store_stock_only": false,
+      "categories": [
+        {
+          "path": "57892,57958,,",
+          "gender_id": 57892,
+          "gender_name": "WOMEN",
+          "class_id": 57958,
+          "class_name": "아우터",
+          "category_id": null,
+          "category_name": null
+        },
+        {
+          "path": "57893,57966,,",
+          "gender_id": 57893,
+          "gender_name": "MEN",
+          "class_id": 57966,
+          "class_name": "아우터",
+          "category_id": null,
+          "category_name": null
+        }
+      ],
+      "discount_started_on": "2026-12-17",
+      "limited_offer_ends_on": null,
+      "option_limited_discount": false,
+      "lowest_price_krw": 59900,
+      "original_price_krw": 69900,
+      "original_price_source": "price_history",
+      "discount_amount_krw": 10000,
+      "discount_rate": 14
+    },
+    {
       "product_id": "E487396-000",
       "l1_id": "487396",
       "name": "유틸리티코튼블렌드파카",
@@ -19243,26 +18997,12 @@
           "display_code": "31",
           "name": "BEIGE",
           "filter_code": "BEIGE"
-        },
-        {
-          "code": "COL09",
-          "display_code": "09",
-          "name": "BLACK",
-          "filter_code": "BLACK"
-        },
-        {
-          "code": "COL19",
-          "display_code": "19",
-          "name": "WINE",
-          "filter_code": "RED"
         }
       ],
       "sizes": [
-        "3XL",
-        "S",
-        "XXL"
+        "3XL"
       ],
-      "available_sizes_count": 3,
+      "available_sizes_count": 1,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
@@ -19290,6 +19030,100 @@
       "original_price_source": "price_history",
       "discount_amount_krw": 50000,
       "discount_rate": 63
+    },
+    {
+      "product_id": "E487404-000",
+      "l1_id": "487404",
+      "name": "PUFFTECH컴팩트재킷",
+      "gender_category": "WOMEN",
+      "size_gender": "WOMEN",
+      "price_group": "00",
+      "price_krw": 59900,
+      "base_price_krw": 59900,
+      "promo_price_krw": 59900,
+      "price_flags": [
+        {
+          "code": "discount",
+          "name": "2026/12/17부터 가격인하",
+          "type": "price_flag",
+          "flag_color": "discount"
+        }
+      ],
+      "representative_color": {
+        "code": "COL32",
+        "display_code": "32",
+        "name": "BEIGE",
+        "filter_code": "BEIGE"
+      },
+      "colors": [
+        {
+          "code": "COL32",
+          "display_code": "32",
+          "name": "BEIGE",
+          "filter_code": "BEIGE"
+        },
+        {
+          "code": "COL01",
+          "display_code": "01",
+          "name": "OFF WHITE",
+          "filter_code": "WHITE"
+        },
+        {
+          "code": "COL09",
+          "display_code": "09",
+          "name": "BLACK",
+          "filter_code": "BLACK"
+        },
+        {
+          "code": "COL37",
+          "display_code": "37",
+          "name": "BROWN",
+          "filter_code": "BROWN"
+        },
+        {
+          "code": "COL69",
+          "display_code": "69",
+          "name": "NAVY",
+          "filter_code": "BLUE"
+        }
+      ],
+      "sizes": [
+        "3XL",
+        "L",
+        "M",
+        "S",
+        "XL",
+        "XS",
+        "XXL"
+      ],
+      "available_sizes_count": 7,
+      "availability_status": "available",
+      "availability_label": "판매중",
+      "rating_average": 4.7,
+      "rating_count": 147,
+      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487404/item/krgoods_32_487404_3x4.jpg",
+      "detail_url": "https://www.uniqlo.com/kr/ko/products/E487404-000/00?colorDisplayCode=32",
+      "sales": true,
+      "store_stock_only": false,
+      "categories": [
+        {
+          "path": "57892,57958,,",
+          "gender_id": 57892,
+          "gender_name": "WOMEN",
+          "class_id": 57958,
+          "class_name": "아우터",
+          "category_id": null,
+          "category_name": null
+        }
+      ],
+      "discount_started_on": "2026-12-17",
+      "limited_offer_ends_on": null,
+      "option_limited_discount": false,
+      "lowest_price_krw": 59900,
+      "original_price_krw": 79900,
+      "original_price_source": "price_history",
+      "discount_amount_krw": 20000,
+      "discount_rate": 25
     },
     {
       "product_id": "E487405-000",
@@ -19430,7 +19264,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.5,
-      "rating_count": 48,
+      "rating_count": 51,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487408/item/krgoods_09_487408_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E487408-000/00?colorDisplayCode=09",
       "sales": true,
@@ -19490,10 +19324,9 @@
       "sizes": [
         "L",
         "M",
-        "XL",
-        "XXL"
+        "XL"
       ],
-      "available_sizes_count": 4,
+      "available_sizes_count": 3,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.9,
@@ -19658,7 +19491,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.9,
-      "rating_count": 31,
+      "rating_count": 32,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487424/item/krgoods_18_487424_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E487424-000/00?colorDisplayCode=18",
       "sales": true,
@@ -19722,12 +19555,6 @@
           "display_code": "39",
           "name": "DARK BROWN",
           "filter_code": "BROWN"
-        },
-        {
-          "code": "COL09",
-          "display_code": "09",
-          "name": "BLACK",
-          "filter_code": "BLACK"
         },
         {
           "code": "COL57",
@@ -19980,13 +19807,12 @@
       ],
       "sizes": [
         "3XL",
-        "4XL",
         "L",
         "M",
         "S",
         "XL"
       ],
-      "available_sizes_count": 6,
+      "available_sizes_count": 5,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
@@ -20043,23 +19869,29 @@
         }
       ],
       "representative_color": {
-        "code": "COL11",
-        "display_code": "11",
-        "name": "PINK",
-        "filter_code": "PINK"
+        "code": "COL69",
+        "display_code": "69",
+        "name": "NAVY",
+        "filter_code": "BLUE"
       },
       "colors": [
         {
-          "code": "COL11",
-          "display_code": "11",
-          "name": "PINK",
-          "filter_code": "PINK"
+          "code": "COL69",
+          "display_code": "69",
+          "name": "NAVY",
+          "filter_code": "BLUE"
         },
         {
           "code": "COL03",
           "display_code": "03",
           "name": "GRAY",
           "filter_code": "GRAY"
+        },
+        {
+          "code": "COL11",
+          "display_code": "11",
+          "name": "PINK",
+          "filter_code": "PINK"
         },
         {
           "code": "COL15",
@@ -20072,12 +19904,6 @@
           "display_code": "57",
           "name": "OLIVE",
           "filter_code": "GREEN"
-        },
-        {
-          "code": "COL69",
-          "display_code": "69",
-          "name": "NAVY",
-          "filter_code": "BLUE"
         }
       ],
       "sizes": [
@@ -20092,8 +19918,8 @@
       "availability_label": "판매중",
       "rating_average": 3.7,
       "rating_count": 11,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487514/item/krgoods_11_487514_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E487514-000/00?colorDisplayCode=11",
+      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487514/item/krgoods_69_487514_3x4.jpg",
+      "detail_url": "https://www.uniqlo.com/kr/ko/products/E487514-000/00?colorDisplayCode=69",
       "sales": true,
       "store_stock_only": false,
       "categories": [
@@ -20453,161 +20279,6 @@
       "discount_rate": 20
     },
     {
-      "product_id": "E487526-000",
-      "l1_id": "487526",
-      "name": "레이온블라우스(스트라이프)",
-      "gender_category": "WOMEN",
-      "size_gender": "WOMEN",
-      "price_group": "01",
-      "price_krw": 19900,
-      "base_price_krw": 19900,
-      "promo_price_krw": 19900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/12/15부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        },
-        {
-          "code": "colorSizeLimitedPrice",
-          "name": "옵션할인",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL63",
-        "display_code": "63",
-        "name": "BLUE",
-        "filter_code": "BLUE"
-      },
-      "colors": [
-        {
-          "code": "COL63",
-          "display_code": "63",
-          "name": "BLUE",
-          "filter_code": "BLUE"
-        }
-      ],
-      "sizes": [
-        "XXL"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.8,
-      "rating_count": 28,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487526/item/krgoods_63_487526_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E487526-000/01?colorDisplayCode=63",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,95354,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 95354,
-          "class_name": "셔츠 & 블라우스",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-12-15",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": true,
-      "lowest_price_krw": 19900,
-      "original_price_krw": 39900,
-      "original_price_source": "regular_price",
-      "discount_amount_krw": 20000,
-      "discount_rate": 50
-    },
-    {
-      "product_id": "E487589-000",
-      "l1_id": "487589",
-      "name": "코튼볼륨이지팬츠",
-      "gender_category": "WOMEN",
-      "size_gender": "WOMEN",
-      "price_group": "01",
-      "price_krw": 12900,
-      "base_price_krw": 12900,
-      "promo_price_krw": 12900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/11/24부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        },
-        {
-          "code": "colorSizeLimitedPrice",
-          "name": "옵션할인",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL11",
-        "display_code": "11",
-        "name": "PINK",
-        "filter_code": "PINK"
-      },
-      "colors": [
-        {
-          "code": "COL11",
-          "display_code": "11",
-          "name": "PINK",
-          "filter_code": "PINK"
-        },
-        {
-          "code": "COL57",
-          "display_code": "57",
-          "name": "OLIVE",
-          "filter_code": "GREEN"
-        }
-      ],
-      "sizes": [
-        "S"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.7,
-      "rating_count": 105,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487589/item/krgoods_11_487589_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E487589-000/01?colorDisplayCode=11",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,57960,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 57960,
-          "class_name": "팬츠",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57892,57964,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 57964,
-          "class_name": "파자마 & 홈웨어",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-11-24",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": true,
-      "lowest_price_krw": 12900,
-      "original_price_krw": 39900,
-      "original_price_source": "regular_price",
-      "discount_amount_krw": 27000,
-      "discount_rate": 68
-    },
-    {
       "product_id": "E487594-000",
       "l1_id": "487594",
       "name": "보아후리스콤비네이션재킷",
@@ -20670,7 +20341,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 124,
+      "rating_count": 127,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487594/item/krgoods_09_487594_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E487594-000/00?colorDisplayCode=09",
       "sales": true,
@@ -21267,11 +20938,10 @@
         "L",
         "M",
         "S",
-        "XL",
         "XS",
         "XXL"
       ],
-      "available_sizes_count": 6,
+      "available_sizes_count": 5,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.5,
@@ -21346,7 +21016,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 40,
+      "rating_count": 42,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487832/item/krgoods_01_487832_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E487832-000/00?colorDisplayCode=01",
       "sales": true,
@@ -21515,7 +21185,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
-      "rating_count": 40,
+      "rating_count": 41,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487851/item/krgoods_01_487851_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E487851-000/00?colorDisplayCode=01",
       "sales": true,
@@ -21594,10 +21264,9 @@
         }
       ],
       "sizes": [
-        "L",
         "S"
       ],
-      "available_sizes_count": 2,
+      "available_sizes_count": 1,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.4,
@@ -21950,7 +21619,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 271,
+      "rating_count": 275,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487929/item/krgoods_58_487929_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E487929-000/00?colorDisplayCode=58",
       "sales": true,
@@ -22308,13 +21977,11 @@
       ],
       "sizes": [
         "3XL",
-        "4XL",
         "L",
-        "M",
         "XL",
         "XXL"
       ],
-      "available_sizes_count": 6,
+      "available_sizes_count": 4,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
@@ -22393,7 +22060,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 5,
-      "rating_count": 8,
+      "rating_count": 9,
       "image_url": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/487950/item/goods_66_487950_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E487950-000/00?colorDisplayCode=35",
       "sales": true,
@@ -22530,14 +22197,13 @@
       ],
       "sizes": [
         "22",
-        "23",
-        "25"
+        "23"
       ],
-      "available_sizes_count": 3,
+      "available_sizes_count": 2,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
-      "rating_count": 46,
+      "rating_count": 47,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487978/item/krgoods_66_487978_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E487978-000/00?colorDisplayCode=66",
       "sales": true,
@@ -22560,140 +22226,6 @@
       "original_price_krw": 59900,
       "original_price_source": "price_history",
       "discount_amount_krw": 40000,
-      "discount_rate": 67
-    },
-    {
-      "product_id": "E487997-000",
-      "l1_id": "487997",
-      "name": "브러시드저지플레어스커트",
-      "gender_category": "WOMEN",
-      "size_gender": "WOMEN",
-      "price_group": "00",
-      "price_krw": 39900,
-      "base_price_krw": 39900,
-      "promo_price_krw": 39900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/11/17부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL04",
-        "display_code": "04",
-        "name": "GRAY",
-        "filter_code": "GRAY"
-      },
-      "colors": [
-        {
-          "code": "COL04",
-          "display_code": "04",
-          "name": "GRAY",
-          "filter_code": "GRAY"
-        },
-        {
-          "code": "COL79",
-          "display_code": "79",
-          "name": "DARK PURPLE",
-          "filter_code": "PURPLE"
-        }
-      ],
-      "sizes": [
-        "S"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.8,
-      "rating_count": 23,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487997/item/krgoods_04_487997_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E487997-000/00?colorDisplayCode=04",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,57961,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 57961,
-          "class_name": "스커트 & 원피스",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-11-17",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 39900,
-      "original_price_krw": 49900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 10000,
-      "discount_rate": 20
-    },
-    {
-      "product_id": "E488071-000",
-      "l1_id": "488071",
-      "name": "NY POP ART UT(그래픽T)Andy Warhol",
-      "gender_category": "MEN",
-      "size_gender": "MEN",
-      "price_group": "00",
-      "price_krw": 9900,
-      "base_price_krw": 9900,
-      "promo_price_krw": 9900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/11/17부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL00",
-        "display_code": "00",
-        "name": "WHITE",
-        "filter_code": "WHITE"
-      },
-      "colors": [
-        {
-          "code": "COL00",
-          "display_code": "00",
-          "name": "WHITE",
-          "filter_code": "WHITE"
-        }
-      ],
-      "sizes": [
-        "3XL"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 5,
-      "rating_count": 6,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488071/item/krgoods_00_488071_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E488071-000/00?colorDisplayCode=00",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57893,57967,,",
-          "gender_id": 57893,
-          "gender_name": "MEN",
-          "class_id": 57967,
-          "class_name": "티셔츠 & 스웨트셔츠 & 후리스",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-11-17",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 9900,
-      "original_price_krw": 29900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 20000,
       "discount_rate": 67
     },
     {
@@ -22726,20 +22258,13 @@
           "display_code": "09",
           "name": "BLACK",
           "filter_code": "BLACK"
-        },
-        {
-          "code": "COL36",
-          "display_code": "36",
-          "name": "BROWN",
-          "filter_code": "BROWN"
         }
       ],
       "sizes": [
-        "L",
         "M",
         "S"
       ],
-      "available_sizes_count": 3,
+      "available_sizes_count": 2,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 5,
@@ -22807,12 +22332,6 @@
           "display_code": "37",
           "name": "BROWN",
           "filter_code": "BROWN"
-        },
-        {
-          "code": "COL09",
-          "display_code": "09",
-          "name": "BLACK",
-          "filter_code": "BLACK"
         },
         {
           "code": "COL32",
@@ -23150,152 +22669,6 @@
       "discount_rate": 23
     },
     {
-      "product_id": "E488182-000",
-      "l1_id": "488182",
-      "name": "롱셔츠(체크)",
-      "gender_category": "WOMEN",
-      "size_gender": "WOMEN",
-      "price_group": "00",
-      "price_krw": 12900,
-      "base_price_krw": 12900,
-      "promo_price_krw": 12900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/11/17부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL01",
-        "display_code": "01",
-        "name": "OFF WHITE",
-        "filter_code": "WHITE"
-      },
-      "colors": [
-        {
-          "code": "COL01",
-          "display_code": "01",
-          "name": "OFF WHITE",
-          "filter_code": "WHITE"
-        }
-      ],
-      "sizes": [
-        "S"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.1,
-      "rating_count": 8,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488182/item/krgoods_01_488182_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E488182-000/00?colorDisplayCode=01",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,95354,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 95354,
-          "class_name": "셔츠 & 블라우스",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57892,107542,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 107542,
-          "class_name": "Special Collaborations",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-11-17",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 12900,
-      "original_price_krw": 49900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 37000,
-      "discount_rate": 74
-    },
-    {
-      "product_id": "E488187-000",
-      "l1_id": "488187",
-      "name": "램스울크루넥스웨터",
-      "gender_category": "WOMEN",
-      "size_gender": "WOMEN",
-      "price_group": "00",
-      "price_krw": 39900,
-      "base_price_krw": 39900,
-      "promo_price_krw": 39900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/11/17부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL15",
-        "display_code": "15",
-        "name": "RED",
-        "filter_code": "RED"
-      },
-      "colors": [
-        {
-          "code": "COL31",
-          "display_code": "31",
-          "name": "BEIGE",
-          "filter_code": "BEIGE"
-        }
-      ],
-      "sizes": [
-        "L"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.6,
-      "rating_count": 12,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488187/item/krgoods_31_488187_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E488187-000/00?colorDisplayCode=15",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,95353,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 95353,
-          "class_name": "니트 & 가디건",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57892,107542,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 107542,
-          "class_name": "Special Collaborations",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-11-17",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 39900,
-      "original_price_krw": 49900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 10000,
-      "discount_rate": 20
-    },
-    {
       "product_id": "E488191-000",
       "l1_id": "488191",
       "name": "램스울스탠드칼라가디건",
@@ -23350,8 +22723,8 @@
       "available_sizes_count": 6,
       "availability_status": "available",
       "availability_label": "판매중",
-      "rating_average": 4.4,
-      "rating_count": 111,
+      "rating_average": 4.5,
+      "rating_count": 112,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488191/item/krgoods_06_488191_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E488191-000/00?colorDisplayCode=06",
       "sales": true,
@@ -23418,10 +22791,9 @@
         }
       ],
       "sizes": [
-        "M",
         "S"
       ],
-      "available_sizes_count": 2,
+      "available_sizes_count": 1,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
@@ -23533,79 +22905,6 @@
       "discount_rate": 60
     },
     {
-      "product_id": "E488209-000",
-      "l1_id": "488209",
-      "name": "램스울크루넥스웨터",
-      "gender_category": "WOMEN",
-      "size_gender": "WOMEN",
-      "price_group": "00",
-      "price_krw": 39900,
-      "base_price_krw": 39900,
-      "promo_price_krw": 39900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/11/17부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL15",
-        "display_code": "15",
-        "name": "RED",
-        "filter_code": "RED"
-      },
-      "colors": [
-        {
-          "code": "COL15",
-          "display_code": "15",
-          "name": "RED",
-          "filter_code": "RED"
-        }
-      ],
-      "sizes": [
-        "S"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 3.8,
-      "rating_count": 8,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488209/item/krgoods_15_488209_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E488209-000/00?colorDisplayCode=15",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,95353,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 95353,
-          "class_name": "니트 & 가디건",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57892,107542,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 107542,
-          "class_name": "Special Collaborations",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-11-17",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 39900,
-      "original_price_krw": 49900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 10000,
-      "discount_rate": 20
-    },
-    {
       "product_id": "E488210-000",
       "l1_id": "488210",
       "name": "메리노블렌드헨리넥스웨터",
@@ -23631,6 +22930,12 @@
       },
       "colors": [
         {
+          "code": "COL16",
+          "display_code": "16",
+          "name": "RED",
+          "filter_code": "RED"
+        },
+        {
           "code": "COL69",
           "display_code": "69",
           "name": "NAVY",
@@ -23645,7 +22950,7 @@
       "availability_label": "판매중",
       "rating_average": 4.9,
       "rating_count": 14,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488210/item/krgoods_69_488210_3x4.jpg",
+      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488210/item/krgoods_16_488210_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E488210-000/00?colorDisplayCode=30",
       "sales": true,
       "store_stock_only": false,
@@ -23877,9 +23182,10 @@
         }
       ],
       "sizes": [
-        "S"
+        "S",
+        "XS"
       ],
-      "available_sizes_count": 1,
+      "available_sizes_count": 2,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
@@ -24051,14 +23357,13 @@
       ],
       "sizes": [
         "3XL",
-        "L",
         "M",
         "S",
         "XL",
         "XS",
         "XXL"
       ],
-      "available_sizes_count": 7,
+      "available_sizes_count": 6,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
@@ -24258,8 +23563,8 @@
       "available_sizes_count": 2,
       "availability_status": "available",
       "availability_label": "판매중",
-      "rating_average": 5,
-      "rating_count": 5,
+      "rating_average": 4.8,
+      "rating_count": 6,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488248/item/krgoods_09_488248_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E488248-000/00?colorDisplayCode=09",
       "sales": true,
@@ -24353,7 +23658,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 139,
+      "rating_count": 140,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488302/item/krgoods_38_488302_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E488302-000/00?colorDisplayCode=38",
       "sales": true,
@@ -24484,103 +23789,6 @@
       "discount_rate": 50
     },
     {
-      "product_id": "E488440-000",
-      "l1_id": "488440",
-      "name": "울캐시미어비니",
-      "gender_category": "UNISEX",
-      "size_gender": "MEN",
-      "price_group": "00",
-      "price_krw": 29900,
-      "base_price_krw": 29900,
-      "promo_price_krw": 29900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/11/24부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL05",
-        "display_code": "05",
-        "name": "GRAY",
-        "filter_code": "GRAY"
-      },
-      "colors": [
-        {
-          "code": "COL05",
-          "display_code": "05",
-          "name": "GRAY",
-          "filter_code": "GRAY"
-        },
-        {
-          "code": "COL69",
-          "display_code": "69",
-          "name": "NAVY",
-          "filter_code": "BLUE"
-        }
-      ],
-      "sizes": [
-        "FREE"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4,
-      "rating_count": 3,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488440/item/krgoods_05_488440_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E488440-000/00?colorDisplayCode=05",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,57965,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 57965,
-          "class_name": "액세서리",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57892,107542,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 107542,
-          "class_name": "Special Collaborations",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57893,57972,,",
-          "gender_id": 57893,
-          "gender_name": "MEN",
-          "class_id": 57972,
-          "class_name": "액세서리",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57893,107543,,",
-          "gender_id": 57893,
-          "gender_name": "MEN",
-          "class_id": 107543,
-          "class_name": "Special Collaborations",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-11-24",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 29900,
-      "original_price_krw": 49900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 20000,
-      "discount_rate": 40
-    },
-    {
       "product_id": "E488441-000",
       "l1_id": "488441",
       "name": "울캐시미어스톨",
@@ -24676,255 +23884,6 @@
       "original_price_source": "price_history",
       "discount_amount_krw": 30000,
       "discount_rate": 38
-    },
-    {
-      "product_id": "E488450-000",
-      "l1_id": "488450",
-      "name": "배기진",
-      "gender_category": "WOMEN",
-      "size_gender": "WOMEN",
-      "price_group": "00",
-      "price_krw": 19900,
-      "base_price_krw": 19900,
-      "promo_price_krw": 19900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/12/15부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL65",
-        "display_code": "65",
-        "name": "BLUE",
-        "filter_code": "BLUE"
-      },
-      "colors": [
-        {
-          "code": "COL65",
-          "display_code": "65",
-          "name": "BLUE",
-          "filter_code": "BLUE"
-        }
-      ],
-      "sizes": [
-        "XS"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.4,
-      "rating_count": 24,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488450/item/krgoods_65_488450_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E488450-000/00?colorDisplayCode=65",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,57960,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 57960,
-          "class_name": "팬츠",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57892,107542,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 107542,
-          "class_name": "Special Collaborations",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-12-15",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 19900,
-      "original_price_krw": 59900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 40000,
-      "discount_rate": 67
-    },
-    {
-      "product_id": "E488459-000",
-      "l1_id": "488459",
-      "name": "후드롱코트(오버사이즈핏)",
-      "gender_category": "UNISEX",
-      "size_gender": "WOMEN",
-      "price_group": "00",
-      "price_krw": 49900,
-      "base_price_krw": 49900,
-      "promo_price_krw": 49900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/12/15부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL08",
-        "display_code": "08",
-        "name": "DARK GRAY",
-        "filter_code": "GRAY"
-      },
-      "colors": [
-        {
-          "code": "COL08",
-          "display_code": "08",
-          "name": "DARK GRAY",
-          "filter_code": "GRAY"
-        },
-        {
-          "code": "COL33",
-          "display_code": "33",
-          "name": "KHAKI",
-          "filter_code": "BROWN"
-        }
-      ],
-      "sizes": [
-        "S"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.7,
-      "rating_count": 12,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488459/item/krgoods_08_488459_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E488459-000/00?colorDisplayCode=08",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,57958,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 57958,
-          "class_name": "아우터",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57892,107542,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 107542,
-          "class_name": "Special Collaborations",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57893,57966,,",
-          "gender_id": 57893,
-          "gender_name": "MEN",
-          "class_id": 57966,
-          "class_name": "아우터",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57893,107543,,",
-          "gender_id": 57893,
-          "gender_name": "MEN",
-          "class_id": 107543,
-          "class_name": "Special Collaborations",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-12-15",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 49900,
-      "original_price_krw": 129000,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 79100,
-      "discount_rate": 61
-    },
-    {
-      "product_id": "E488462-000",
-      "l1_id": "488462",
-      "name": "와이드스트레이트진",
-      "gender_category": "WOMEN",
-      "size_gender": "WOMEN",
-      "price_group": "00",
-      "price_krw": 19900,
-      "base_price_krw": 19900,
-      "promo_price_krw": 19900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/11/10부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL34",
-        "display_code": "34",
-        "name": "BROWN",
-        "filter_code": "BROWN"
-      },
-      "colors": [
-        {
-          "code": "COL34",
-          "display_code": "34",
-          "name": "BROWN",
-          "filter_code": "BROWN"
-        },
-        {
-          "code": "COL22",
-          "display_code": "22",
-          "name": "ORANGE",
-          "filter_code": "ORANGE"
-        }
-      ],
-      "sizes": [
-        "25"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.7,
-      "rating_count": 53,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488462/item/krgoods_34_488462_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E488462-000/00?colorDisplayCode=34",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,57960,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 57960,
-          "class_name": "팬츠",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57892,107542,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 107542,
-          "class_name": "Special Collaborations",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-11-10",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 19900,
-      "original_price_krw": 59900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 40000,
-      "discount_rate": 67
     },
     {
       "product_id": "E488522-000",
@@ -25176,7 +24135,7 @@
       "option_limited_discount": true,
       "lowest_price_krw": 29900,
       "original_price_krw": 49900,
-      "original_price_source": "price_history",
+      "original_price_source": "regular_price",
       "discount_amount_krw": 20000,
       "discount_rate": 40
     },
@@ -25271,6 +24230,95 @@
       "discount_rate": 50
     },
     {
+      "product_id": "E488571-000",
+      "l1_id": "488571",
+      "name": "후리스쇼트블루종",
+      "gender_category": "WOMEN",
+      "size_gender": "WOMEN",
+      "price_group": "00",
+      "price_krw": 49900,
+      "base_price_krw": 49900,
+      "promo_price_krw": 49900,
+      "price_flags": [
+        {
+          "code": "discount",
+          "name": "2026/11/17부터 가격인하",
+          "type": "price_flag",
+          "flag_color": "discount"
+        }
+      ],
+      "representative_color": {
+        "code": "COL69",
+        "display_code": "69",
+        "name": "NAVY",
+        "filter_code": "BLUE"
+      },
+      "colors": [
+        {
+          "code": "COL69",
+          "display_code": "69",
+          "name": "NAVY",
+          "filter_code": "BLUE"
+        },
+        {
+          "code": "COL30",
+          "display_code": "30",
+          "name": "NATURAL",
+          "filter_code": "BEIGE"
+        }
+      ],
+      "sizes": [
+        "S",
+        "XXL"
+      ],
+      "available_sizes_count": 2,
+      "availability_status": "available",
+      "availability_label": "판매중",
+      "rating_average": 4.6,
+      "rating_count": 16,
+      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488571/item/krgoods_69_488571_3x4.jpg",
+      "detail_url": "https://www.uniqlo.com/kr/ko/products/E488571-000/00?colorDisplayCode=69",
+      "sales": true,
+      "store_stock_only": false,
+      "categories": [
+        {
+          "path": "57892,57958,,",
+          "gender_id": 57892,
+          "gender_name": "WOMEN",
+          "class_id": 57958,
+          "class_name": "아우터",
+          "category_id": null,
+          "category_name": null
+        },
+        {
+          "path": "57892,57959,,",
+          "gender_id": 57892,
+          "gender_name": "WOMEN",
+          "class_id": 57959,
+          "class_name": "티셔츠 & 스웨트셔츠 & 후리스",
+          "category_id": null,
+          "category_name": null
+        },
+        {
+          "path": "57892,107542,,",
+          "gender_id": 57892,
+          "gender_name": "WOMEN",
+          "class_id": 107542,
+          "class_name": "Special Collaborations",
+          "category_id": null,
+          "category_name": null
+        }
+      ],
+      "discount_started_on": "2026-11-17",
+      "limited_offer_ends_on": null,
+      "option_limited_discount": false,
+      "lowest_price_krw": 49900,
+      "original_price_krw": 59900,
+      "original_price_source": "price_history",
+      "discount_amount_krw": 10000,
+      "discount_rate": 17
+    },
+    {
       "product_id": "E488605-000",
       "l1_id": "488605",
       "name": "모크넥T(긴팔)",
@@ -25303,10 +24351,9 @@
         }
       ],
       "sizes": [
-        "S",
         "XL"
       ],
-      "available_sizes_count": 2,
+      "available_sizes_count": 1,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 5,
@@ -25354,70 +24401,6 @@
       "discount_rate": 50
     },
     {
-      "product_id": "E488652-000",
-      "l1_id": "488652",
-      "name": "테일러드재킷(릴랙스핏)",
-      "gender_category": "WOMEN",
-      "size_gender": "WOMEN",
-      "price_group": "00",
-      "price_krw": 49900,
-      "base_price_krw": 49900,
-      "promo_price_krw": 49900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/11/17부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL09",
-        "display_code": "09",
-        "name": "BLACK",
-        "filter_code": "BLACK"
-      },
-      "colors": [
-        {
-          "code": "COL09",
-          "display_code": "09",
-          "name": "BLACK",
-          "filter_code": "BLACK"
-        }
-      ],
-      "sizes": [
-        "M"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.2,
-      "rating_count": 9,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488652/item/krgoods_09_488652_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E488652-000/00?colorDisplayCode=09",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,57958,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 57958,
-          "class_name": "아우터",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-11-17",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 49900,
-      "original_price_krw": 89900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 40000,
-      "discount_rate": 44
-    },
-    {
       "product_id": "E488668-000",
       "l1_id": "488668",
       "name": "울트라스트레치드라이쇼츠(보이)",
@@ -25450,10 +24433,9 @@
         }
       ],
       "sizes": [
-        "3XL",
-        "XXL"
+        "3XL"
       ],
-      "available_sizes_count": 2,
+      "available_sizes_count": 1,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
@@ -25526,11 +24508,10 @@
       "sizes": [
         "3XL",
         "L",
-        "M",
         "XL",
         "XXL"
       ],
-      "available_sizes_count": 5,
+      "available_sizes_count": 4,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
@@ -25608,10 +24589,9 @@
       ],
       "sizes": [
         "M",
-        "S",
-        "XL"
+        "S"
       ],
-      "available_sizes_count": 3,
+      "available_sizes_count": 2,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.9,
@@ -25920,8 +24900,8 @@
       "available_sizes_count": 8,
       "availability_status": "available",
       "availability_label": "판매중",
-      "rating_average": 5,
-      "rating_count": 6,
+      "rating_average": 4.8,
+      "rating_count": 8,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488747/item/krgoods_32_488747_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E488747-000/00?colorDisplayCode=32",
       "sales": true,
@@ -26232,7 +25212,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.9,
-      "rating_count": 66,
+      "rating_count": 67,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488760/item/krgoods_30_488760_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E488760-000/00?colorDisplayCode=30",
       "sales": true,
@@ -26283,103 +25263,6 @@
       "original_price_source": "price_history",
       "discount_amount_krw": 30000,
       "discount_rate": 50
-    },
-    {
-      "product_id": "E488774-000",
-      "l1_id": "488774",
-      "name": "윈드블럭후리스재킷",
-      "gender_category": "UNISEX",
-      "size_gender": "MEN",
-      "price_group": "00",
-      "price_krw": 59900,
-      "base_price_krw": 59900,
-      "promo_price_krw": 59900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/11/24부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL26",
-        "display_code": "26",
-        "name": "ORANGE",
-        "filter_code": "ORANGE"
-      },
-      "colors": [
-        {
-          "code": "COL26",
-          "display_code": "26",
-          "name": "ORANGE",
-          "filter_code": "ORANGE"
-        },
-        {
-          "code": "COL36",
-          "display_code": "36",
-          "name": "BROWN",
-          "filter_code": "BROWN"
-        }
-      ],
-      "sizes": [
-        "S"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 5,
-      "rating_count": 17,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488774/item/krgoods_26_488774_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E488774-000/00?colorDisplayCode=26",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,107542,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 107542,
-          "class_name": "Special Collaborations",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57893,57966,,",
-          "gender_id": 57893,
-          "gender_name": "MEN",
-          "class_id": 57966,
-          "class_name": "아우터",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57893,57967,,",
-          "gender_id": 57893,
-          "gender_name": "MEN",
-          "class_id": 57967,
-          "class_name": "티셔츠 & 스웨트셔츠 & 후리스",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57893,107543,,",
-          "gender_id": 57893,
-          "gender_name": "MEN",
-          "class_id": 107543,
-          "class_name": "Special Collaborations",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-11-24",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 59900,
-      "original_price_krw": 79900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 20000,
-      "discount_rate": 25
     },
     {
       "product_id": "E488775-000",
@@ -26503,15 +25386,14 @@
       ],
       "sizes": [
         "3XL",
-        "S",
         "XS",
         "XXL"
       ],
-      "available_sizes_count": 4,
+      "available_sizes_count": 3,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.9,
-      "rating_count": 10,
+      "rating_count": 11,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488785/item/krgoods_34_488785_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E488785-000/00?colorDisplayCode=34",
       "sales": true,
@@ -27285,80 +26167,6 @@
       "discount_rate": 20
     },
     {
-      "product_id": "E488882-000",
-      "l1_id": "488882",
-      "name": "볼륨팬츠",
-      "gender_category": "WOMEN",
-      "size_gender": "WOMEN",
-      "price_group": "00",
-      "price_krw": 19900,
-      "base_price_krw": 19900,
-      "promo_price_krw": 19900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/12/15부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL09",
-        "display_code": "09",
-        "name": "BLACK",
-        "filter_code": "BLACK"
-      },
-      "colors": [
-        {
-          "code": "COL08",
-          "display_code": "08",
-          "name": "DARK GRAY",
-          "filter_code": "GRAY"
-        }
-      ],
-      "sizes": [
-        "M",
-        "S"
-      ],
-      "available_sizes_count": 2,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.5,
-      "rating_count": 31,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488882/item/krgoods_08_488882_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E488882-000/00?colorDisplayCode=09",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,57960,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 57960,
-          "class_name": "팬츠",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57892,107542,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 107542,
-          "class_name": "Special Collaborations",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-12-15",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 19900,
-      "original_price_krw": 59900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 40000,
-      "discount_rate": 67
-    },
-    {
       "product_id": "E488939-000",
       "l1_id": "488939",
       "name": "KIDS드라이스웨트풀집파카(컬러블록)",
@@ -27388,19 +26196,12 @@
           "display_code": "55",
           "name": "GREEN",
           "filter_code": "GREEN"
-        },
-        {
-          "code": "COL69",
-          "display_code": "69",
-          "name": "NAVY",
-          "filter_code": "BLUE"
         }
       ],
       "sizes": [
-        "110(4-5세)",
-        "130(8-9세)"
+        "110(4-5세)"
       ],
-      "available_sizes_count": 2,
+      "available_sizes_count": 1,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 5,
@@ -27582,10 +26383,9 @@
         "4XL",
         "M",
         "S",
-        "XL",
         "XXL"
       ],
-      "available_sizes_count": 6,
+      "available_sizes_count": 5,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.1,
@@ -27723,12 +26523,11 @@
         }
       ],
       "sizes": [
-        "L",
         "XL",
         "XS",
         "XXL"
       ],
-      "available_sizes_count": 4,
+      "available_sizes_count": 3,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.5,
@@ -27841,7 +26640,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 157,
+      "rating_count": 158,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489110/item/krgoods_27_489110_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E489110-000/00?colorDisplayCode=27",
       "sales": true,
@@ -27937,7 +26736,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 63,
+      "rating_count": 64,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489121/item/krgoods_10_489121_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E489121-000/00?colorDisplayCode=10",
       "sales": true,
@@ -28026,12 +26825,10 @@
       ],
       "sizes": [
         "3XL",
-        "S",
-        "XL",
         "XS",
         "XXL"
       ],
-      "available_sizes_count": 5,
+      "available_sizes_count": 3,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.9,
@@ -28164,11 +26961,9 @@
         }
       ],
       "sizes": [
-        "3XL",
-        "M",
         "XS"
       ],
-      "available_sizes_count": 3,
+      "available_sizes_count": 1,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
@@ -28196,88 +26991,6 @@
       "original_price_source": "price_history",
       "discount_amount_krw": 20000,
       "discount_rate": 67
-    },
-    {
-      "product_id": "E489398-000",
-      "l1_id": "489398",
-      "name": "립V넥가디건(스트라이프)",
-      "gender_category": "WOMEN",
-      "size_gender": "WOMEN",
-      "price_group": "00",
-      "price_krw": 7900,
-      "base_price_krw": 7900,
-      "promo_price_krw": 7900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/11/10부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL16",
-        "display_code": "16",
-        "name": "RED",
-        "filter_code": "RED"
-      },
-      "colors": [
-        {
-          "code": "COL69",
-          "display_code": "69",
-          "name": "NAVY",
-          "filter_code": "BLUE"
-        }
-      ],
-      "sizes": [
-        "L"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 5,
-      "rating_count": 23,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489398/item/krgoods_69_489398_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E489398-000/00?colorDisplayCode=16",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,95353,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 95353,
-          "class_name": "니트 & 가디건",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57892,57964,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 57964,
-          "class_name": "파자마 & 홈웨어",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57892,148314,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 148314,
-          "class_name": "라운지 & 언더웨어 컬렉션",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-11-10",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 7900,
-      "original_price_krw": 29900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 22000,
-      "discount_rate": 74
     },
     {
       "product_id": "E489406-000",
@@ -28739,7 +27452,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.9,
-      "rating_count": 13,
+      "rating_count": 14,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489482/item/krgoods_33_489482_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E489482-000/00?colorDisplayCode=33",
       "sales": true,
@@ -29068,10 +27781,9 @@
         }
       ],
       "sizes": [
-        "3XL",
-        "XXL"
+        "3XL"
       ],
-      "available_sizes_count": 2,
+      "available_sizes_count": 1,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4,
@@ -29158,11 +27870,10 @@
       ],
       "sizes": [
         "L",
-        "M",
         "S",
         "XL"
       ],
-      "available_sizes_count": 4,
+      "available_sizes_count": 3,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
@@ -29920,23 +28631,16 @@
           "display_code": "09",
           "name": "BLACK",
           "filter_code": "BLACK"
-        },
-        {
-          "code": "COL38",
-          "display_code": "38",
-          "name": "DARK BROWN",
-          "filter_code": "BROWN"
         }
       ],
       "sizes": [
-        "58",
         "61"
       ],
-      "available_sizes_count": 2,
+      "available_sizes_count": 1,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 91,
+      "rating_count": 92,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491087/item/krgoods_09_491087_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E491087-000/00?colorDisplayCode=09",
       "sales": true,
@@ -30141,7 +28845,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 74,
+      "rating_count": 75,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491104/item/krgoods_69_491104_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E491104-000/00?colorDisplayCode=69",
       "sales": true,
@@ -30205,14 +28909,13 @@
         }
       ],
       "sizes": [
-        "22",
-        "30"
+        "22"
       ],
-      "available_sizes_count": 2,
+      "available_sizes_count": 1,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 34,
+      "rating_count": 35,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491116/item/krgoods_62_491116_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E491116-000/01?colorDisplayCode=62",
       "sales": true,
@@ -30599,7 +29302,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 53,
+      "rating_count": 55,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491292/item/krgoods_09_491292_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E491292-000/00?colorDisplayCode=09",
       "sales": true,
@@ -30632,70 +29335,6 @@
       "original_price_source": "price_history",
       "discount_amount_krw": 40000,
       "discount_rate": 40
-    },
-    {
-      "product_id": "E491294-000",
-      "l1_id": "491294",
-      "name": "코튼셔츠",
-      "gender_category": "WOMEN",
-      "size_gender": "WOMEN",
-      "price_group": "00",
-      "price_krw": 19900,
-      "base_price_krw": 19900,
-      "promo_price_krw": 19900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/11/17부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL63",
-        "display_code": "63",
-        "name": "BLUE",
-        "filter_code": "BLUE"
-      },
-      "colors": [
-        {
-          "code": "COL35",
-          "display_code": "35",
-          "name": "BROWN",
-          "filter_code": "BROWN"
-        }
-      ],
-      "sizes": [
-        "S"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.7,
-      "rating_count": 42,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491294/item/krgoods_35_491294_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E491294-000/00?colorDisplayCode=63",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,95354,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 95354,
-          "class_name": "셔츠 & 블라우스",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-11-17",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 19900,
-      "original_price_krw": 49900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 30000,
-      "discount_rate": 60
     },
     {
       "product_id": "E491360-000",
@@ -31374,97 +30013,6 @@
       "discount_rate": 20
     },
     {
-      "product_id": "E491779-000",
-      "l1_id": "491779",
-      "name": "웜보아스웨트팬츠",
-      "gender_category": "WOMEN",
-      "size_gender": "WOMEN",
-      "price_group": "00",
-      "price_krw": 29900,
-      "base_price_krw": 29900,
-      "promo_price_krw": 29900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/11/24부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL09",
-        "display_code": "09",
-        "name": "BLACK",
-        "filter_code": "BLACK"
-      },
-      "colors": [
-        {
-          "code": "COL09",
-          "display_code": "09",
-          "name": "BLACK",
-          "filter_code": "BLACK"
-        },
-        {
-          "code": "COL03",
-          "display_code": "03",
-          "name": "GRAY",
-          "filter_code": "GRAY"
-        }
-      ],
-      "sizes": [
-        "L",
-        "S",
-        "XL",
-        "XS"
-      ],
-      "available_sizes_count": 4,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.6,
-      "rating_count": 22,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491779/item/krgoods_09_491779_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E491779-000/00?colorDisplayCode=09",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,57959,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 57959,
-          "class_name": "티셔츠 & 스웨트셔츠 & 후리스",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57892,57960,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 57960,
-          "class_name": "팬츠",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57892,57962,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 57962,
-          "class_name": "스포츠 유틸리티 웨어",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-11-24",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 29900,
-      "original_price_krw": 49900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 20000,
-      "discount_rate": 40
-    },
-    {
       "product_id": "E491807-000",
       "l1_id": "491807",
       "name": "GU 3D배럴레그진(다리길이73~76cm)",
@@ -31577,12 +30125,18 @@
         }
       ],
       "representative_color": {
-        "code": "COL07",
-        "display_code": "07",
-        "name": "GRAY",
-        "filter_code": "GRAY"
+        "code": "COL38",
+        "display_code": "38",
+        "name": "DARK BROWN",
+        "filter_code": "BROWN"
       },
       "colors": [
+        {
+          "code": "COL38",
+          "display_code": "38",
+          "name": "DARK BROWN",
+          "filter_code": "BROWN"
+        },
         {
           "code": "COL07",
           "display_code": "07",
@@ -31594,26 +30148,19 @@
           "display_code": "09",
           "name": "BLACK",
           "filter_code": "BLACK"
-        },
-        {
-          "code": "COL38",
-          "display_code": "38",
-          "name": "DARK BROWN",
-          "filter_code": "BROWN"
         }
       ],
       "sizes": [
-        "L",
         "M",
         "S"
       ],
-      "available_sizes_count": 3,
+      "available_sizes_count": 2,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.5,
       "rating_count": 5,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491809/item/krgoods_07_491809_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E491809-000/00?colorDisplayCode=07",
+      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491809/item/krgoods_38_491809_3x4.jpg",
+      "detail_url": "https://www.uniqlo.com/kr/ko/products/E491809-000/00?colorDisplayCode=38",
       "sales": true,
       "store_stock_only": false,
       "categories": [
@@ -32014,18 +30561,12 @@
         }
       ],
       "representative_color": {
-        "code": "COL69",
-        "display_code": "69",
-        "name": "NAVY",
-        "filter_code": "BLUE"
+        "code": "COL09",
+        "display_code": "09",
+        "name": "BLACK",
+        "filter_code": "BLACK"
       },
       "colors": [
-        {
-          "code": "COL69",
-          "display_code": "69",
-          "name": "NAVY",
-          "filter_code": "BLUE"
-        },
         {
           "code": "COL09",
           "display_code": "09",
@@ -32037,21 +30578,25 @@
           "display_code": "56",
           "name": "OLIVE",
           "filter_code": "GREEN"
+        },
+        {
+          "code": "COL69",
+          "display_code": "69",
+          "name": "NAVY",
+          "filter_code": "BLUE"
         }
       ],
       "sizes": [
-        "L",
         "M",
-        "S",
-        "XL"
+        "S"
       ],
-      "available_sizes_count": 4,
+      "available_sizes_count": 2,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
       "rating_count": 11,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491815/item/krgoods_69_491815_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E491815-000/00?colorDisplayCode=69",
+      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491815/item/krgoods_09_491815_3x4.jpg",
+      "detail_url": "https://www.uniqlo.com/kr/ko/products/E491815-000/00?colorDisplayCode=09",
       "sales": true,
       "store_stock_only": false,
       "categories": [
@@ -32140,12 +30685,6 @@
           "display_code": "49",
           "name": "MUSTARD",
           "filter_code": "YELLOW"
-        },
-        {
-          "code": "COL03",
-          "display_code": "03",
-          "name": "GRAY",
-          "filter_code": "GRAY"
         },
         {
           "code": "COL09",
@@ -33041,8 +31580,8 @@
       "available_sizes_count": 4,
       "availability_status": "available",
       "availability_label": "판매중",
-      "rating_average": 4.6,
-      "rating_count": 6,
+      "rating_average": 4.7,
+      "rating_count": 7,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491831/item/krgoods_68_491831_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E491831-000/00?colorDisplayCode=68",
       "sales": true,
@@ -33486,7 +32025,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.2,
-      "rating_count": 23,
+      "rating_count": 24,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491839/item/krgoods_09_491839_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E491839-000/00?colorDisplayCode=09",
       "sales": true,
@@ -33721,11 +32260,9 @@
         }
       ],
       "sizes": [
-        "M",
-        "S",
-        "XL"
+        "S"
       ],
-      "available_sizes_count": 3,
+      "available_sizes_count": 1,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.5,
@@ -33875,19 +32412,12 @@
           "display_code": "56",
           "name": "OLIVE",
           "filter_code": "GREEN"
-        },
-        {
-          "code": "COL69",
-          "display_code": "69",
-          "name": "NAVY",
-          "filter_code": "BLUE"
         }
       ],
       "sizes": [
-        "L",
         "XL"
       ],
-      "available_sizes_count": 2,
+      "available_sizes_count": 1,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.5,
@@ -34476,20 +33006,13 @@
           "display_code": "08",
           "name": "DARK GRAY",
           "filter_code": "GRAY"
-        },
-        {
-          "code": "COL62",
-          "display_code": "62",
-          "name": "BLUE",
-          "filter_code": "BLUE"
         }
       ],
       "sizes": [
         "M",
-        "S",
-        "XL"
+        "S"
       ],
-      "available_sizes_count": 3,
+      "available_sizes_count": 2,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
@@ -34730,16 +33253,14 @@
         }
       ],
       "sizes": [
-        "L",
         "M",
-        "S",
-        "XL"
+        "S"
       ],
-      "available_sizes_count": 4,
+      "available_sizes_count": 2,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
-      "rating_count": 76,
+      "rating_count": 77,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491860/item/krgoods_02_491860_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E491860-000/00?colorDisplayCode=02",
       "sales": true,
@@ -34832,8 +33353,8 @@
       "available_sizes_count": 4,
       "availability_status": "available",
       "availability_label": "판매중",
-      "rating_average": 3.7,
-      "rating_count": 7,
+      "rating_average": 3.8,
+      "rating_count": 8,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491861/item/krgoods_03_491861_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E491861-000/00?colorDisplayCode=03",
       "sales": true,
@@ -35367,12 +33888,6 @@
           "display_code": "38",
           "name": "DARK BROWN",
           "filter_code": "BROWN"
-        },
-        {
-          "code": "COL53",
-          "display_code": "53",
-          "name": "GREEN",
-          "filter_code": "GREEN"
         }
       ],
       "sizes": [
@@ -35385,7 +33900,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.5,
-      "rating_count": 24,
+      "rating_count": 25,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491868/item/krgoods_08_491868_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E491868-000/00?colorDisplayCode=08",
       "sales": true,
@@ -35512,86 +34027,6 @@
       "discount_rate": 33
     },
     {
-      "product_id": "E491870-000",
-      "l1_id": "491870",
-      "name": "GU퍼피터치니트리본가디건",
-      "gender_category": "WOMEN",
-      "size_gender": "WOMEN",
-      "price_group": "00",
-      "price_krw": 19900,
-      "base_price_krw": 19900,
-      "promo_price_krw": 19900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/11/10부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL09",
-        "display_code": "09",
-        "name": "BLACK",
-        "filter_code": "BLACK"
-      },
-      "colors": [
-        {
-          "code": "COL09",
-          "display_code": "09",
-          "name": "BLACK",
-          "filter_code": "BLACK"
-        },
-        {
-          "code": "COL06",
-          "display_code": "06",
-          "name": "GRAY",
-          "filter_code": "GRAY"
-        }
-      ],
-      "sizes": [
-        "L",
-        "M"
-      ],
-      "available_sizes_count": 2,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.6,
-      "rating_count": 3,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491870/item/krgoods_09_491870_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E491870-000/00?colorDisplayCode=09",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,95353,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 95353,
-          "class_name": "니트 & 가디건",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57892,124424,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 124424,
-          "class_name": "GU",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-11-10",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 19900,
-      "original_price_krw": 29900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 10000,
-      "discount_rate": 33
-    },
-    {
       "product_id": "E491873-000",
       "l1_id": "491873",
       "name": "GU시어체크T(긴팔)",
@@ -35632,10 +34067,9 @@
       "sizes": [
         "L",
         "M",
-        "S",
-        "XL"
+        "S"
       ],
-      "available_sizes_count": 4,
+      "available_sizes_count": 3,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.9,
@@ -35800,10 +34234,9 @@
       ],
       "sizes": [
         "M",
-        "S",
-        "XL"
+        "S"
       ],
-      "available_sizes_count": 3,
+      "available_sizes_count": 2,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
@@ -35922,79 +34355,6 @@
       "original_price_source": "price_history",
       "discount_amount_krw": 17000,
       "discount_rate": 57
-    },
-    {
-      "product_id": "E491883-000",
-      "l1_id": "491883",
-      "name": "GU울트라스트레치볼륨솔부츠",
-      "gender_category": "WOMEN",
-      "size_gender": "WOMEN",
-      "price_group": "00",
-      "price_krw": 39900,
-      "base_price_krw": 39900,
-      "promo_price_krw": 39900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/12/01부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL38",
-        "display_code": "38",
-        "name": "DARK BROWN",
-        "filter_code": "BROWN"
-      },
-      "colors": [
-        {
-          "code": "COL09",
-          "display_code": "09",
-          "name": "BLACK",
-          "filter_code": "BLACK"
-        }
-      ],
-      "sizes": [
-        "M"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.4,
-      "rating_count": 12,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491883/item/krgoods_09_491883_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E491883-000/00?colorDisplayCode=38",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,57965,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 57965,
-          "class_name": "액세서리",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57892,124424,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 124424,
-          "class_name": "GU",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-12-01",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 39900,
-      "original_price_krw": 49900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 10000,
-      "discount_rate": 20
     },
     {
       "product_id": "E491884-000",
@@ -36440,7 +34800,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 5,
-      "rating_count": 2,
+      "rating_count": 3,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491899/item/krgoods_67_491899_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E491899-000/00?colorDisplayCode=67",
       "sales": true,
@@ -37146,99 +35506,18 @@
           "display_code": "48",
           "name": "YELLOW",
           "filter_code": "YELLOW"
-        },
-        {
-          "code": "COL69",
-          "display_code": "69",
-          "name": "NAVY",
-          "filter_code": "BLUE"
         }
       ],
       "sizes": [
-        "M",
-        "S",
-        "XL"
+        "S"
       ],
-      "available_sizes_count": 3,
+      "available_sizes_count": 1,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
       "rating_count": 12,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491915/item/krgoods_48_491915_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E491915-000/00?colorDisplayCode=48",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,95353,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 95353,
-          "class_name": "니트 & 가디건",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57892,124424,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 124424,
-          "class_name": "GU",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-11-10",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 19900,
-      "original_price_krw": 29900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 10000,
-      "discount_rate": 33
-    },
-    {
-      "product_id": "E491916-000",
-      "l1_id": "491916",
-      "name": "GU퍼피터치니트아가일크루넥가디건",
-      "gender_category": "WOMEN",
-      "size_gender": "WOMEN",
-      "price_group": "00",
-      "price_krw": 19900,
-      "base_price_krw": 19900,
-      "promo_price_krw": 19900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/11/10부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL03",
-        "display_code": "03",
-        "name": "GRAY",
-        "filter_code": "GRAY"
-      },
-      "colors": [
-        {
-          "code": "COL37",
-          "display_code": "37",
-          "name": "BROWN",
-          "filter_code": "BROWN"
-        }
-      ],
-      "sizes": [
-        "M"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.8,
-      "rating_count": 20,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491916/item/krgoods_37_491916_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E491916-000/00?colorDisplayCode=03",
       "sales": true,
       "store_stock_only": false,
       "categories": [
@@ -37318,7 +35597,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 5,
-      "rating_count": 2,
+      "rating_count": 3,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491917/item/krgoods_18_491917_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E491917-000/00?colorDisplayCode=18",
       "sales": true,
@@ -37351,79 +35630,6 @@
       "original_price_source": "price_history",
       "discount_amount_krw": 10000,
       "discount_rate": 25
-    },
-    {
-      "product_id": "E491919-000",
-      "l1_id": "491919",
-      "name": "GU브로드클로스파자마(긴팔)",
-      "gender_category": "MEN",
-      "size_gender": "MEN",
-      "price_group": "00",
-      "price_krw": 19900,
-      "base_price_krw": 19900,
-      "promo_price_krw": 19900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/11/24부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL65",
-        "display_code": "65",
-        "name": "BLUE",
-        "filter_code": "BLUE"
-      },
-      "colors": [
-        {
-          "code": "COL65",
-          "display_code": "65",
-          "name": "BLUE",
-          "filter_code": "BLUE"
-        }
-      ],
-      "sizes": [
-        "M"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.2,
-      "rating_count": 5,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491919/item/krgoods_65_491919_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E491919-000/00?colorDisplayCode=65",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57893,57971,,",
-          "gender_id": 57893,
-          "gender_name": "MEN",
-          "class_id": 57971,
-          "class_name": "이지 팬츠 & 파자마",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57893,124425,,",
-          "gender_id": 57893,
-          "gender_name": "MEN",
-          "class_id": 124425,
-          "class_name": "GU",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-11-24",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 19900,
-      "original_price_krw": 49900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 30000,
-      "discount_rate": 60
     },
     {
       "product_id": "E491922-000",
@@ -37630,12 +35836,6 @@
           "filter_code": "BEIGE"
         },
         {
-          "code": "COL02",
-          "display_code": "02",
-          "name": "LIGHT GRAY",
-          "filter_code": "GRAY"
-        },
-        {
           "code": "COL09",
           "display_code": "09",
           "name": "BLACK",
@@ -37649,10 +35849,9 @@
         }
       ],
       "sizes": [
-        "M",
         "S"
       ],
-      "available_sizes_count": 2,
+      "available_sizes_count": 1,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 5,
@@ -38161,10 +36360,9 @@
       "sizes": [
         "L",
         "M",
-        "S",
-        "XL"
+        "S"
       ],
-      "available_sizes_count": 4,
+      "available_sizes_count": 3,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 3,
@@ -38249,10 +36447,9 @@
       "sizes": [
         "L",
         "M",
-        "S",
-        "XL"
+        "S"
       ],
-      "available_sizes_count": 4,
+      "available_sizes_count": 3,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.3,
@@ -38320,18 +36517,6 @@
           "display_code": "11",
           "name": "PINK",
           "filter_code": "PINK"
-        },
-        {
-          "code": "COL30",
-          "display_code": "30",
-          "name": "NATURAL",
-          "filter_code": "BEIGE"
-        },
-        {
-          "code": "COL50",
-          "display_code": "50",
-          "name": "LIGHT GREEN",
-          "filter_code": "GREEN"
         }
       ],
       "sizes": [
@@ -38343,7 +36528,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
-      "rating_count": 13,
+      "rating_count": 14,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491935/item/krgoods_11_491935_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E491935-000/00?colorDisplayCode=11",
       "sales": true,
@@ -38660,17 +36845,16 @@
           "filter_code": "GREEN"
         },
         {
-          "code": "COL09",
-          "display_code": "09",
-          "name": "BLACK",
-          "filter_code": "BLACK"
+          "code": "COL03",
+          "display_code": "03",
+          "name": "GRAY",
+          "filter_code": "GRAY"
         }
       ],
       "sizes": [
-        "M",
         "S"
       ],
-      "available_sizes_count": 2,
+      "available_sizes_count": 1,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
@@ -38859,11 +37043,10 @@
         }
       ],
       "sizes": [
-        "L",
         "M",
         "S"
       ],
-      "available_sizes_count": 3,
+      "available_sizes_count": 2,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
@@ -39268,6 +37451,12 @@
           "filter_code": "GRAY"
         },
         {
+          "code": "COL58",
+          "display_code": "58",
+          "name": "DARK GREEN",
+          "filter_code": "GREEN"
+        },
+        {
           "code": "COL69",
           "display_code": "69",
           "name": "NAVY",
@@ -39533,12 +37722,6 @@
           "display_code": "07",
           "name": "GRAY",
           "filter_code": "GRAY"
-        },
-        {
-          "code": "COL69",
-          "display_code": "69",
-          "name": "NAVY",
-          "filter_code": "BLUE"
         }
       ],
       "sizes": [
@@ -39735,12 +37918,6 @@
       },
       "colors": [
         {
-          "code": "COL30",
-          "display_code": "30",
-          "name": "NATURAL",
-          "filter_code": "BEIGE"
-        },
-        {
           "code": "COL39",
           "display_code": "39",
           "name": "DARK BROWN",
@@ -39748,16 +37925,14 @@
         }
       ],
       "sizes": [
-        "58",
-        "64",
-        "67"
+        "58"
       ],
-      "available_sizes_count": 3,
+      "available_sizes_count": 1,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
       "rating_count": 26,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/492171/item/krgoods_30_492171_3x4.jpg",
+      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/492171/item/krgoods_39_492171_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E492171-000/00?colorDisplayCode=30",
       "sales": true,
       "store_stock_only": false,
@@ -39923,12 +38098,6 @@
           "display_code": "30",
           "name": "NATURAL",
           "filter_code": "BEIGE"
-        },
-        {
-          "code": "COL09",
-          "display_code": "09",
-          "name": "BLACK",
-          "filter_code": "BLACK"
         }
       ],
       "sizes": [
@@ -39939,8 +38108,8 @@
       "available_sizes_count": 3,
       "availability_status": "available",
       "availability_label": "판매중",
-      "rating_average": 4.5,
-      "rating_count": 38,
+      "rating_average": 4.4,
+      "rating_count": 39,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/492224/item/krgoods_30_492224_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E492224-000/00?colorDisplayCode=30",
       "sales": true,
@@ -40451,10 +38620,9 @@
       "sizes": [
         "L",
         "M",
-        "XL",
-        "XXL"
+        "XL"
       ],
-      "available_sizes_count": 4,
+      "available_sizes_count": 3,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
@@ -40639,8 +38807,8 @@
       "available_sizes_count": 7,
       "availability_status": "available",
       "availability_label": "판매중",
-      "rating_average": 4.8,
-      "rating_count": 5,
+      "rating_average": 4.5,
+      "rating_count": 7,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/492577/item/krgoods_09_492577_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E492577-000/00?colorDisplayCode=09",
       "sales": true,
@@ -41109,70 +39277,6 @@
       "discount_rate": 60
     },
     {
-      "product_id": "E492900-000",
-      "l1_id": "492900",
-      "name": "코튼핏셔츠",
-      "gender_category": "WOMEN",
-      "size_gender": "WOMEN",
-      "price_group": "00",
-      "price_krw": 19900,
-      "base_price_krw": 19900,
-      "promo_price_krw": 19900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/11/10부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL61",
-        "display_code": "61",
-        "name": "BLUE",
-        "filter_code": "BLUE"
-      },
-      "colors": [
-        {
-          "code": "COL00",
-          "display_code": "00",
-          "name": "WHITE",
-          "filter_code": "WHITE"
-        }
-      ],
-      "sizes": [
-        "L"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 4.6,
-      "rating_count": 24,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/492900/item/krgoods_00_492900_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E492900-000/00?colorDisplayCode=61",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,95354,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 95354,
-          "class_name": "셔츠 & 블라우스",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-11-10",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 19900,
-      "original_price_krw": 39900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 20000,
-      "discount_rate": 50
-    },
-    {
       "product_id": "E492991-000",
       "l1_id": "492991",
       "name": "KIDS KAWS UNIVERSE스웨트셔츠A",
@@ -41528,10 +39632,9 @@
         }
       ],
       "sizes": [
-        "150(12-13세)",
         "160(13세-)"
       ],
-      "available_sizes_count": 2,
+      "available_sizes_count": 1,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 5,
@@ -42159,152 +40262,6 @@
       "discount_rate": 40
     },
     {
-      "product_id": "E494702-000",
-      "l1_id": "494702",
-      "name": "GU데님스커트 by rokh",
-      "gender_category": "WOMEN",
-      "size_gender": "WOMEN",
-      "price_group": "00",
-      "price_krw": 39900,
-      "base_price_krw": 39900,
-      "promo_price_krw": 39900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/11/03부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL63",
-        "display_code": "63",
-        "name": "BLUE",
-        "filter_code": "BLUE"
-      },
-      "colors": [
-        {
-          "code": "COL63",
-          "display_code": "63",
-          "name": "BLUE",
-          "filter_code": "BLUE"
-        }
-      ],
-      "sizes": [
-        "M"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 5,
-      "rating_count": 2,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/494702/item/krgoods_63_494702_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E494702-000/00?colorDisplayCode=63",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,57961,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 57961,
-          "class_name": "스커트 & 원피스",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57892,124424,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 124424,
-          "class_name": "GU",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-11-03",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 39900,
-      "original_price_krw": 49900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 10000,
-      "discount_rate": 20
-    },
-    {
-      "product_id": "E494706-000",
-      "l1_id": "494706",
-      "name": "GU케이블백리본스웨터 by rokh",
-      "gender_category": "WOMEN",
-      "size_gender": "WOMEN",
-      "price_group": "00",
-      "price_krw": 39900,
-      "base_price_krw": 39900,
-      "promo_price_krw": 39900,
-      "price_flags": [
-        {
-          "code": "discount",
-          "name": "2026/11/10부터 가격인하",
-          "type": "price_flag",
-          "flag_color": "discount"
-        }
-      ],
-      "representative_color": {
-        "code": "COL15",
-        "display_code": "15",
-        "name": "RED",
-        "filter_code": "RED"
-      },
-      "colors": [
-        {
-          "code": "COL15",
-          "display_code": "15",
-          "name": "RED",
-          "filter_code": "RED"
-        }
-      ],
-      "sizes": [
-        "M"
-      ],
-      "available_sizes_count": 1,
-      "availability_status": "available",
-      "availability_label": "판매중",
-      "rating_average": 5,
-      "rating_count": 8,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/494706/item/krgoods_15_494706_3x4.jpg",
-      "detail_url": "https://www.uniqlo.com/kr/ko/products/E494706-000/00?colorDisplayCode=15",
-      "sales": true,
-      "store_stock_only": false,
-      "categories": [
-        {
-          "path": "57892,95353,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 95353,
-          "class_name": "니트 & 가디건",
-          "category_id": null,
-          "category_name": null
-        },
-        {
-          "path": "57892,124424,,",
-          "gender_id": 57892,
-          "gender_name": "WOMEN",
-          "class_id": 124424,
-          "class_name": "GU",
-          "category_id": null,
-          "category_name": null
-        }
-      ],
-      "discount_started_on": "2026-11-10",
-      "limited_offer_ends_on": null,
-      "option_limited_discount": false,
-      "lowest_price_krw": 39900,
-      "original_price_krw": 49900,
-      "original_price_source": "price_history",
-      "discount_amount_krw": 10000,
-      "discount_rate": 20
-    },
-    {
       "product_id": "E494710-000",
       "l1_id": "494710",
       "name": "GU웜립티셔츠(세트) by rokh",
@@ -42350,8 +40307,8 @@
       "available_sizes_count": 3,
       "availability_status": "available",
       "availability_label": "판매중",
-      "rating_average": 4.7,
-      "rating_count": 9,
+      "rating_average": 4.8,
+      "rating_count": 10,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/494710/item/krgoods_03_494710_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E494710-000/00?colorDisplayCode=03",
       "sales": true,
@@ -42496,20 +40453,13 @@
           "display_code": "65",
           "name": "BLUE",
           "filter_code": "BLUE"
-        },
-        {
-          "code": "COL69",
-          "display_code": "69",
-          "name": "NAVY",
-          "filter_code": "BLUE"
         }
       ],
       "sizes": [
         "M",
-        "S",
-        "XL"
+        "S"
       ],
-      "available_sizes_count": 3,
+      "available_sizes_count": 2,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.7,
@@ -42709,10 +40659,9 @@
       "sizes": [
         "L",
         "M",
-        "S",
-        "XL"
+        "S"
       ],
-      "available_sizes_count": 4,
+      "available_sizes_count": 3,
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.6,
@@ -42830,7 +40779,7 @@
       "availability_status": "available",
       "availability_label": "판매중",
       "rating_average": 4.8,
-      "rating_count": 20,
+      "rating_count": 21,
       "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/494718/item/krgoods_39_494718_3x4.jpg",
       "detail_url": "https://www.uniqlo.com/kr/ko/products/E494718-000/00?colorDisplayCode=39",
       "sales": true,
