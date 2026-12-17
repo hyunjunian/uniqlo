@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-17T01:00:58.990366+00:00",
+  "collected_at": "2026-12-17T22:59:50.392404+00:00",
   "source": "https://www.uniqlo.com/kr/api/commerce/v5/ko/products/taxonomies",
   "category_count": 266,
   "categories": [
@@ -1950,6 +1950,44 @@
     },
     {
       "level": "category",
+      "id": 58002,
+      "name": "와이드 팬츠",
+      "key": "wide-pants",
+      "path": "57892,57960,58002,",
+      "gender_id": 57892,
+      "gender_name": "WOMEN",
+      "class_id": 57960,
+      "class_name": "팬츠",
+      "category_id": 58002,
+      "category_name": "와이드 팬츠",
+      "parent_ids": [
+        57892,
+        57960
+      ],
+      "parent_names": [
+        "WOMEN",
+        "팬츠"
+      ],
+      "raw": {
+        "id": 58002,
+        "name": "와이드 팬츠",
+        "key": "wide-pants",
+        "parents": [
+          {
+            "id": 57892,
+            "name": "WOMEN",
+            "key": "women"
+          },
+          {
+            "id": 57960,
+            "name": "팬츠",
+            "key": "bottoms"
+          }
+        ]
+      }
+    },
+    {
+      "level": "category",
       "id": 58003,
       "name": "진(청바지)",
       "key": "jeans",
@@ -1988,16 +2026,16 @@
     },
     {
       "level": "category",
-      "id": 58005,
-      "name": "스웨트 팬츠",
-      "key": "sweat-pants",
-      "path": "57892,57960,58005,",
+      "id": 58008,
+      "name": "슬랙스(트라우저)",
+      "key": "trousers",
+      "path": "57892,57960,58008,",
       "gender_id": 57892,
       "gender_name": "WOMEN",
       "class_id": 57960,
       "class_name": "팬츠",
-      "category_id": 58005,
-      "category_name": "스웨트 팬츠",
+      "category_id": 58008,
+      "category_name": "슬랙스(트라우저)",
       "parent_ids": [
         57892,
         57960
@@ -2007,47 +2045,9 @@
         "팬츠"
       ],
       "raw": {
-        "id": 58005,
-        "name": "스웨트 팬츠",
-        "key": "sweat-pants",
-        "parents": [
-          {
-            "id": 57892,
-            "name": "WOMEN",
-            "key": "women"
-          },
-          {
-            "id": 57960,
-            "name": "팬츠",
-            "key": "bottoms"
-          }
-        ]
-      }
-    },
-    {
-      "level": "category",
-      "id": 58002,
-      "name": "와이드 팬츠",
-      "key": "wide-pants",
-      "path": "57892,57960,58002,",
-      "gender_id": 57892,
-      "gender_name": "WOMEN",
-      "class_id": 57960,
-      "class_name": "팬츠",
-      "category_id": 58002,
-      "category_name": "와이드 팬츠",
-      "parent_ids": [
-        57892,
-        57960
-      ],
-      "parent_names": [
-        "WOMEN",
-        "팬츠"
-      ],
-      "raw": {
-        "id": 58002,
-        "name": "와이드 팬츠",
-        "key": "wide-pants",
+        "id": 58008,
+        "name": "슬랙스(트라우저)",
+        "key": "trousers",
         "parents": [
           {
             "id": 57892,
@@ -2102,16 +2102,16 @@
     },
     {
       "level": "category",
-      "id": 58008,
-      "name": "슬랙스(트라우저)",
-      "key": "trousers",
-      "path": "57892,57960,58008,",
+      "id": 58005,
+      "name": "스웨트 팬츠",
+      "key": "sweat-pants",
+      "path": "57892,57960,58005,",
       "gender_id": 57892,
       "gender_name": "WOMEN",
       "class_id": 57960,
       "class_name": "팬츠",
-      "category_id": 58008,
-      "category_name": "슬랙스(트라우저)",
+      "category_id": 58005,
+      "category_name": "스웨트 팬츠",
       "parent_ids": [
         57892,
         57960
@@ -2121,9 +2121,9 @@
         "팬츠"
       ],
       "raw": {
-        "id": 58008,
-        "name": "슬랙스(트라우저)",
-        "key": "trousers",
+        "id": 58005,
+        "name": "스웨트 팬츠",
+        "key": "sweat-pants",
         "parents": [
           {
             "id": 57892,
@@ -2520,6 +2520,44 @@
     },
     {
       "level": "category",
+      "id": 58024,
+      "name": "양말",
+      "key": "socks",
+      "path": "57892,57963,58024,",
+      "gender_id": 57892,
+      "gender_name": "WOMEN",
+      "class_id": 57963,
+      "class_name": "이너웨어",
+      "category_id": 58024,
+      "category_name": "양말",
+      "parent_ids": [
+        57892,
+        57963
+      ],
+      "parent_names": [
+        "WOMEN",
+        "이너웨어"
+      ],
+      "raw": {
+        "id": 58024,
+        "name": "양말",
+        "key": "socks",
+        "parents": [
+          {
+            "id": 57892,
+            "name": "WOMEN",
+            "key": "women"
+          },
+          {
+            "id": 57963,
+            "name": "이너웨어",
+            "key": "innerwear"
+          }
+        ]
+      }
+    },
+    {
+      "level": "category",
       "id": 58021,
       "name": "브라탑",
       "key": "bra-tops",
@@ -2580,44 +2618,6 @@
         "id": 58018,
         "name": "에어리즘",
         "key": "airism",
-        "parents": [
-          {
-            "id": 57892,
-            "name": "WOMEN",
-            "key": "women"
-          },
-          {
-            "id": 57963,
-            "name": "이너웨어",
-            "key": "innerwear"
-          }
-        ]
-      }
-    },
-    {
-      "level": "category",
-      "id": 58024,
-      "name": "양말",
-      "key": "socks",
-      "path": "57892,57963,58024,",
-      "gender_id": 57892,
-      "gender_name": "WOMEN",
-      "class_id": 57963,
-      "class_name": "이너웨어",
-      "category_id": 58024,
-      "category_name": "양말",
-      "parent_ids": [
-        57892,
-        57963
-      ],
-      "parent_names": [
-        "WOMEN",
-        "이너웨어"
-      ],
-      "raw": {
-        "id": 58024,
-        "name": "양말",
-        "key": "socks",
         "parents": [
           {
             "id": 57892,
@@ -2710,44 +2710,6 @@
     },
     {
       "level": "category",
-      "id": 58025,
-      "name": "파자마",
-      "key": "loungewear-and-pajamas",
-      "path": "57892,57964,58025,",
-      "gender_id": 57892,
-      "gender_name": "WOMEN",
-      "class_id": 57964,
-      "class_name": "파자마 & 홈웨어",
-      "category_id": 58025,
-      "category_name": "파자마",
-      "parent_ids": [
-        57892,
-        57964
-      ],
-      "parent_names": [
-        "WOMEN",
-        "파자마 & 홈웨어"
-      ],
-      "raw": {
-        "id": 58025,
-        "name": "파자마",
-        "key": "loungewear-and-pajamas",
-        "parents": [
-          {
-            "id": 57892,
-            "name": "WOMEN",
-            "key": "women"
-          },
-          {
-            "id": 57964,
-            "name": "파자마 & 홈웨어",
-            "key": "loungewear-and-homeware"
-          }
-        ]
-      }
-    },
-    {
-      "level": "category",
       "id": 155176,
       "name": "홈웨어 상의",
       "key": "loungewear-tops",
@@ -2770,6 +2732,44 @@
         "id": 155176,
         "name": "홈웨어 상의",
         "key": "loungewear-tops",
+        "parents": [
+          {
+            "id": 57892,
+            "name": "WOMEN",
+            "key": "women"
+          },
+          {
+            "id": 57964,
+            "name": "파자마 & 홈웨어",
+            "key": "loungewear-and-homeware"
+          }
+        ]
+      }
+    },
+    {
+      "level": "category",
+      "id": 58025,
+      "name": "파자마",
+      "key": "loungewear-and-pajamas",
+      "path": "57892,57964,58025,",
+      "gender_id": 57892,
+      "gender_name": "WOMEN",
+      "class_id": 57964,
+      "class_name": "파자마 & 홈웨어",
+      "category_id": 58025,
+      "category_name": "파자마",
+      "parent_ids": [
+        57892,
+        57964
+      ],
+      "parent_names": [
+        "WOMEN",
+        "파자마 & 홈웨어"
+      ],
+      "raw": {
+        "id": 58025,
+        "name": "파자마",
+        "key": "loungewear-and-pajamas",
         "parents": [
           {
             "id": 57892,
@@ -3508,16 +3508,16 @@
     },
     {
       "level": "category",
-      "id": 102264,
-      "name": "히트텍 울트라 웜",
-      "key": "heattech-ultra-warm",
-      "path": "57892,102254,102264,",
+      "id": 104257,
+      "name": "히트텍 캐시미어 블렌드",
+      "key": "heattech-cashmere-blend",
+      "path": "57892,102254,104257,",
       "gender_id": 57892,
       "gender_name": "WOMEN",
       "class_id": 102254,
       "class_name": "히트텍",
-      "category_id": 102264,
-      "category_name": "히트텍 울트라 웜",
+      "category_id": 104257,
+      "category_name": "히트텍 캐시미어 블렌드",
       "parent_ids": [
         57892,
         102254
@@ -3527,9 +3527,9 @@
         "히트텍"
       ],
       "raw": {
-        "id": 102264,
-        "name": "히트텍 울트라 웜",
-        "key": "heattech-ultra-warm",
+        "id": 104257,
+        "name": "히트텍 캐시미어 블렌드",
+        "key": "heattech-cashmere-blend",
         "parents": [
           {
             "id": 57892,
@@ -3584,16 +3584,16 @@
     },
     {
       "level": "category",
-      "id": 104257,
-      "name": "히트텍 캐시미어 블렌드",
-      "key": "heattech-cashmere-blend",
-      "path": "57892,102254,104257,",
+      "id": 102264,
+      "name": "히트텍 울트라 웜",
+      "key": "heattech-ultra-warm",
+      "path": "57892,102254,102264,",
       "gender_id": 57892,
       "gender_name": "WOMEN",
       "class_id": 102254,
       "class_name": "히트텍",
-      "category_id": 104257,
-      "category_name": "히트텍 캐시미어 블렌드",
+      "category_id": 102264,
+      "category_name": "히트텍 울트라 웜",
       "parent_ids": [
         57892,
         102254
@@ -3603,9 +3603,9 @@
         "히트텍"
       ],
       "raw": {
-        "id": 104257,
-        "name": "히트텍 캐시미어 블렌드",
-        "key": "heattech-cashmere-blend",
+        "id": 102264,
+        "name": "히트텍 울트라 웜",
+        "key": "heattech-ultra-warm",
         "parents": [
           {
             "id": 57892,
@@ -5370,82 +5370,6 @@
     },
     {
       "level": "category",
-      "id": 58048,
-      "name": "진(청바지)",
-      "key": "jeans",
-      "path": "57893,57968,58048,",
-      "gender_id": 57893,
-      "gender_name": "MEN",
-      "class_id": 57968,
-      "class_name": "팬츠",
-      "category_id": 58048,
-      "category_name": "진(청바지)",
-      "parent_ids": [
-        57893,
-        57968
-      ],
-      "parent_names": [
-        "MEN",
-        "팬츠"
-      ],
-      "raw": {
-        "id": 58048,
-        "name": "진(청바지)",
-        "key": "jeans",
-        "parents": [
-          {
-            "id": 57893,
-            "name": "MEN",
-            "key": "men"
-          },
-          {
-            "id": 57968,
-            "name": "팬츠",
-            "key": "bottoms"
-          }
-        ]
-      }
-    },
-    {
-      "level": "category",
-      "id": 58050,
-      "name": "스웨트 팬츠 & 조거 팬츠",
-      "key": "sweat-pants",
-      "path": "57893,57968,58050,",
-      "gender_id": 57893,
-      "gender_name": "MEN",
-      "class_id": 57968,
-      "class_name": "팬츠",
-      "category_id": 58050,
-      "category_name": "스웨트 팬츠 & 조거 팬츠",
-      "parent_ids": [
-        57893,
-        57968
-      ],
-      "parent_names": [
-        "MEN",
-        "팬츠"
-      ],
-      "raw": {
-        "id": 58050,
-        "name": "스웨트 팬츠 & 조거 팬츠",
-        "key": "sweat-pants",
-        "parents": [
-          {
-            "id": 57893,
-            "name": "MEN",
-            "key": "men"
-          },
-          {
-            "id": 57968,
-            "name": "팬츠",
-            "key": "bottoms"
-          }
-        ]
-      }
-    },
-    {
-      "level": "category",
       "id": 58046,
       "name": "와이드 팬츠",
       "key": "wide-pants",
@@ -5468,6 +5392,44 @@
         "id": 58046,
         "name": "와이드 팬츠",
         "key": "wide-pants",
+        "parents": [
+          {
+            "id": 57893,
+            "name": "MEN",
+            "key": "men"
+          },
+          {
+            "id": 57968,
+            "name": "팬츠",
+            "key": "bottoms"
+          }
+        ]
+      }
+    },
+    {
+      "level": "category",
+      "id": 58048,
+      "name": "진(청바지)",
+      "key": "jeans",
+      "path": "57893,57968,58048,",
+      "gender_id": 57893,
+      "gender_name": "MEN",
+      "class_id": 57968,
+      "class_name": "팬츠",
+      "category_id": 58048,
+      "category_name": "진(청바지)",
+      "parent_ids": [
+        57893,
+        57968
+      ],
+      "parent_names": [
+        "MEN",
+        "팬츠"
+      ],
+      "raw": {
+        "id": 58048,
+        "name": "진(청바지)",
+        "key": "jeans",
         "parents": [
           {
             "id": 57893,
@@ -5544,6 +5506,44 @@
         "id": 58052,
         "name": "감탄 팬츠",
         "key": "gamtan-pants",
+        "parents": [
+          {
+            "id": 57893,
+            "name": "MEN",
+            "key": "men"
+          },
+          {
+            "id": 57968,
+            "name": "팬츠",
+            "key": "bottoms"
+          }
+        ]
+      }
+    },
+    {
+      "level": "category",
+      "id": 58050,
+      "name": "스웨트 팬츠 & 조거 팬츠",
+      "key": "sweat-pants",
+      "path": "57893,57968,58050,",
+      "gender_id": 57893,
+      "gender_name": "MEN",
+      "class_id": 57968,
+      "class_name": "팬츠",
+      "category_id": 58050,
+      "category_name": "스웨트 팬츠 & 조거 팬츠",
+      "parent_ids": [
+        57893,
+        57968
+      ],
+      "parent_names": [
+        "MEN",
+        "팬츠"
+      ],
+      "raw": {
+        "id": 58050,
+        "name": "스웨트 팬츠 & 조거 팬츠",
+        "key": "sweat-pants",
         "parents": [
           {
             "id": 57893,
@@ -6320,82 +6320,6 @@
     },
     {
       "level": "category",
-      "id": 102316,
-      "name": "히트텍 울트라 웜",
-      "key": "heattech-ultra-warm",
-      "path": "57893,102257,102316,",
-      "gender_id": 57893,
-      "gender_name": "MEN",
-      "class_id": 102257,
-      "class_name": "히트텍",
-      "category_id": 102316,
-      "category_name": "히트텍 울트라 웜",
-      "parent_ids": [
-        57893,
-        102257
-      ],
-      "parent_names": [
-        "MEN",
-        "히트텍"
-      ],
-      "raw": {
-        "id": 102316,
-        "name": "히트텍 울트라 웜",
-        "key": "heattech-ultra-warm",
-        "parents": [
-          {
-            "id": 57893,
-            "name": "MEN",
-            "key": "men"
-          },
-          {
-            "id": 102257,
-            "name": "히트텍",
-            "key": "heattech"
-          }
-        ]
-      }
-    },
-    {
-      "level": "category",
-      "id": 102314,
-      "name": "히트텍",
-      "key": "heattech",
-      "path": "57893,102257,102314,",
-      "gender_id": 57893,
-      "gender_name": "MEN",
-      "class_id": 102257,
-      "class_name": "히트텍",
-      "category_id": 102314,
-      "category_name": "히트텍",
-      "parent_ids": [
-        57893,
-        102257
-      ],
-      "parent_names": [
-        "MEN",
-        "히트텍"
-      ],
-      "raw": {
-        "id": 102314,
-        "name": "히트텍",
-        "key": "heattech",
-        "parents": [
-          {
-            "id": 57893,
-            "name": "MEN",
-            "key": "men"
-          },
-          {
-            "id": 102257,
-            "name": "히트텍",
-            "key": "heattech"
-          }
-        ]
-      }
-    },
-    {
-      "level": "category",
       "id": 128518,
       "name": "히트텍 캐시미어 블렌드",
       "key": "heattech-cashmere-blend",
@@ -6456,6 +6380,82 @@
         "id": 102315,
         "name": "히트텍 코튼 엑스트라 웜",
         "key": "heattech-extra-warm",
+        "parents": [
+          {
+            "id": 57893,
+            "name": "MEN",
+            "key": "men"
+          },
+          {
+            "id": 102257,
+            "name": "히트텍",
+            "key": "heattech"
+          }
+        ]
+      }
+    },
+    {
+      "level": "category",
+      "id": 102314,
+      "name": "히트텍",
+      "key": "heattech",
+      "path": "57893,102257,102314,",
+      "gender_id": 57893,
+      "gender_name": "MEN",
+      "class_id": 102257,
+      "class_name": "히트텍",
+      "category_id": 102314,
+      "category_name": "히트텍",
+      "parent_ids": [
+        57893,
+        102257
+      ],
+      "parent_names": [
+        "MEN",
+        "히트텍"
+      ],
+      "raw": {
+        "id": 102314,
+        "name": "히트텍",
+        "key": "heattech",
+        "parents": [
+          {
+            "id": 57893,
+            "name": "MEN",
+            "key": "men"
+          },
+          {
+            "id": 102257,
+            "name": "히트텍",
+            "key": "heattech"
+          }
+        ]
+      }
+    },
+    {
+      "level": "category",
+      "id": 102316,
+      "name": "히트텍 울트라 웜",
+      "key": "heattech-ultra-warm",
+      "path": "57893,102257,102316,",
+      "gender_id": 57893,
+      "gender_name": "MEN",
+      "class_id": 102257,
+      "class_name": "히트텍",
+      "category_id": 102316,
+      "category_name": "히트텍 울트라 웜",
+      "parent_ids": [
+        57893,
+        102257
+      ],
+      "parent_names": [
+        "MEN",
+        "히트텍"
+      ],
+      "raw": {
+        "id": 102316,
+        "name": "히트텍 울트라 웜",
+        "key": "heattech-ultra-warm",
         "parents": [
           {
             "id": 57893,
@@ -8524,44 +8524,6 @@
     },
     {
       "level": "category",
-      "id": 103083,
-      "name": "히트텍 울트라 웜",
-      "key": "heattech-ultra-warm",
-      "path": "57894,103078,103083,",
-      "gender_id": 57894,
-      "gender_name": "KIDS",
-      "class_id": 103078,
-      "class_name": "히트텍",
-      "category_id": 103083,
-      "category_name": "히트텍 울트라 웜",
-      "parent_ids": [
-        57894,
-        103078
-      ],
-      "parent_names": [
-        "KIDS",
-        "히트텍"
-      ],
-      "raw": {
-        "id": 103083,
-        "name": "히트텍 울트라 웜",
-        "key": "heattech-ultra-warm",
-        "parents": [
-          {
-            "id": 57894,
-            "name": "KIDS",
-            "key": "kids"
-          },
-          {
-            "id": 103078,
-            "name": "히트텍",
-            "key": "heattech"
-          }
-        ]
-      }
-    },
-    {
-      "level": "category",
       "id": 103082,
       "name": "히트텍 코튼 엑스트라 웜",
       "key": "heattech-extra-warm",
@@ -8584,6 +8546,44 @@
         "id": 103082,
         "name": "히트텍 코튼 엑스트라 웜",
         "key": "heattech-extra-warm",
+        "parents": [
+          {
+            "id": 57894,
+            "name": "KIDS",
+            "key": "kids"
+          },
+          {
+            "id": 103078,
+            "name": "히트텍",
+            "key": "heattech"
+          }
+        ]
+      }
+    },
+    {
+      "level": "category",
+      "id": 103083,
+      "name": "히트텍 울트라 웜",
+      "key": "heattech-ultra-warm",
+      "path": "57894,103078,103083,",
+      "gender_id": 57894,
+      "gender_name": "KIDS",
+      "class_id": 103078,
+      "class_name": "히트텍",
+      "category_id": 103083,
+      "category_name": "히트텍 울트라 웜",
+      "parent_ids": [
+        57894,
+        103078
+      ],
+      "parent_names": [
+        "KIDS",
+        "히트텍"
+      ],
+      "raw": {
+        "id": 103083,
+        "name": "히트텍 울트라 웜",
+        "key": "heattech-ultra-warm",
         "parents": [
           {
             "id": 57894,
@@ -9208,44 +9208,6 @@
     },
     {
       "level": "category",
-      "id": 58103,
-      "name": "패딩 & 후리스",
-      "key": "outerwear",
-      "path": "57925,57980,58103,",
-      "gender_id": 57925,
-      "gender_name": "BABY",
-      "class_id": 57980,
-      "class_name": "신생아(0개월~2세)",
-      "category_id": 58103,
-      "category_name": "패딩 & 후리스",
-      "parent_ids": [
-        57925,
-        57980
-      ],
-      "parent_names": [
-        "BABY",
-        "신생아(0개월~2세)"
-      ],
-      "raw": {
-        "id": 58103,
-        "name": "패딩 & 후리스",
-        "key": "outerwear",
-        "parents": [
-          {
-            "id": 57925,
-            "name": "BABY",
-            "key": "baby"
-          },
-          {
-            "id": 57980,
-            "name": "신생아(0개월~2세)",
-            "key": "newborn"
-          }
-        ]
-      }
-    },
-    {
-      "level": "category",
       "id": 58105,
       "name": "레깅스 & 팬츠",
       "key": "pants-and-leggings",
@@ -9268,6 +9230,44 @@
         "id": 58105,
         "name": "레깅스 & 팬츠",
         "key": "pants-and-leggings",
+        "parents": [
+          {
+            "id": 57925,
+            "name": "BABY",
+            "key": "baby"
+          },
+          {
+            "id": 57980,
+            "name": "신생아(0개월~2세)",
+            "key": "newborn"
+          }
+        ]
+      }
+    },
+    {
+      "level": "category",
+      "id": 58103,
+      "name": "패딩 & 후리스",
+      "key": "outerwear",
+      "path": "57925,57980,58103,",
+      "gender_id": 57925,
+      "gender_name": "BABY",
+      "class_id": 57980,
+      "class_name": "신생아(0개월~2세)",
+      "category_id": 58103,
+      "category_name": "패딩 & 후리스",
+      "parent_ids": [
+        57925,
+        57980
+      ],
+      "parent_names": [
+        "BABY",
+        "신생아(0개월~2세)"
+      ],
+      "raw": {
+        "id": 58103,
+        "name": "패딩 & 후리스",
+        "key": "outerwear",
         "parents": [
           {
             "id": 57925,
@@ -9474,16 +9474,16 @@
     },
     {
       "level": "category",
-      "id": 58110,
-      "name": "패딩 & 후리스",
-      "key": "outerwear",
-      "path": "57925,57981,58110,",
+      "id": 58116,
+      "name": "히트텍 & 이너웨어",
+      "key": "innerwear",
+      "path": "57925,57981,58116,",
       "gender_id": 57925,
       "gender_name": "BABY",
       "class_id": 57981,
       "class_name": "영유아(6개월~5세)",
-      "category_id": 58110,
-      "category_name": "패딩 & 후리스",
+      "category_id": 58116,
+      "category_name": "히트텍 & 이너웨어",
       "parent_ids": [
         57925,
         57981
@@ -9493,47 +9493,9 @@
         "영유아(6개월~5세)"
       ],
       "raw": {
-        "id": 58110,
-        "name": "패딩 & 후리스",
-        "key": "outerwear",
-        "parents": [
-          {
-            "id": 57925,
-            "name": "BABY",
-            "key": "baby"
-          },
-          {
-            "id": 57981,
-            "name": "영유아(6개월~5세)",
-            "key": "toddler"
-          }
-        ]
-      }
-    },
-    {
-      "level": "category",
-      "id": 58113,
-      "name": "레깅스 & 팬츠",
-      "key": "pants-and-leggings",
-      "path": "57925,57981,58113,",
-      "gender_id": 57925,
-      "gender_name": "BABY",
-      "class_id": 57981,
-      "class_name": "영유아(6개월~5세)",
-      "category_id": 58113,
-      "category_name": "레깅스 & 팬츠",
-      "parent_ids": [
-        57925,
-        57981
-      ],
-      "parent_names": [
-        "BABY",
-        "영유아(6개월~5세)"
-      ],
-      "raw": {
-        "id": 58113,
-        "name": "레깅스 & 팬츠",
-        "key": "pants-and-leggings",
+        "id": 58116,
+        "name": "히트텍 & 이너웨어",
+        "key": "innerwear",
         "parents": [
           {
             "id": 57925,
@@ -9588,16 +9550,16 @@
     },
     {
       "level": "category",
-      "id": 58116,
-      "name": "히트텍 & 이너웨어",
-      "key": "innerwear",
-      "path": "57925,57981,58116,",
+      "id": 58110,
+      "name": "패딩 & 후리스",
+      "key": "outerwear",
+      "path": "57925,57981,58110,",
       "gender_id": 57925,
       "gender_name": "BABY",
       "class_id": 57981,
       "class_name": "영유아(6개월~5세)",
-      "category_id": 58116,
-      "category_name": "히트텍 & 이너웨어",
+      "category_id": 58110,
+      "category_name": "패딩 & 후리스",
       "parent_ids": [
         57925,
         57981
@@ -9607,9 +9569,9 @@
         "영유아(6개월~5세)"
       ],
       "raw": {
-        "id": 58116,
-        "name": "히트텍 & 이너웨어",
-        "key": "innerwear",
+        "id": 58110,
+        "name": "패딩 & 후리스",
+        "key": "outerwear",
         "parents": [
           {
             "id": 57925,
@@ -9648,6 +9610,44 @@
         "id": 58111,
         "name": "티셔츠 & 스웨트셔츠",
         "key": "tops",
+        "parents": [
+          {
+            "id": 57925,
+            "name": "BABY",
+            "key": "baby"
+          },
+          {
+            "id": 57981,
+            "name": "영유아(6개월~5세)",
+            "key": "toddler"
+          }
+        ]
+      }
+    },
+    {
+      "level": "category",
+      "id": 58113,
+      "name": "레깅스 & 팬츠",
+      "key": "pants-and-leggings",
+      "path": "57925,57981,58113,",
+      "gender_id": 57925,
+      "gender_name": "BABY",
+      "class_id": 57981,
+      "class_name": "영유아(6개월~5세)",
+      "category_id": 58113,
+      "category_name": "레깅스 & 팬츠",
+      "parent_ids": [
+        57925,
+        57981
+      ],
+      "parent_names": [
+        "BABY",
+        "영유아(6개월~5세)"
+      ],
+      "raw": {
+        "id": 58113,
+        "name": "레깅스 & 팬츠",
+        "key": "pants-and-leggings",
         "parents": [
           {
             "id": 57925,
