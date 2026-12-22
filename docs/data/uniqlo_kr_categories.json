@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-20T22:41:35.675950+00:00",
+  "collected_at": "2026-12-22T01:46:11.812822+00:00",
   "source": "https://www.uniqlo.com/kr/api/commerce/v5/ko/products/taxonomies",
   "category_count": 266,
   "categories": [
@@ -7384,44 +7384,6 @@
     },
     {
       "level": "category",
-      "id": 150161,
-      "name": "니트 & 가디건",
-      "key": "knitwear",
-      "path": "57894,150160,150161,",
-      "gender_id": 57894,
-      "gender_name": "KIDS",
-      "class_id": 150160,
-      "class_name": "여아",
-      "category_id": 150161,
-      "category_name": "니트 & 가디건",
-      "parent_ids": [
-        57894,
-        150160
-      ],
-      "parent_names": [
-        "KIDS",
-        "여아"
-      ],
-      "raw": {
-        "id": 150161,
-        "name": "니트 & 가디건",
-        "key": "knitwear",
-        "parents": [
-          {
-            "id": 57894,
-            "name": "KIDS",
-            "key": "kids"
-          },
-          {
-            "id": 150160,
-            "name": "여아",
-            "key": "girls"
-          }
-        ]
-      }
-    },
-    {
-      "level": "category",
       "id": 150167,
       "name": "티셔츠 & 스웨트셔츠",
       "key": "tops",
@@ -7444,6 +7406,44 @@
         "id": 150167,
         "name": "티셔츠 & 스웨트셔츠",
         "key": "tops",
+        "parents": [
+          {
+            "id": 57894,
+            "name": "KIDS",
+            "key": "kids"
+          },
+          {
+            "id": 150160,
+            "name": "여아",
+            "key": "girls"
+          }
+        ]
+      }
+    },
+    {
+      "level": "category",
+      "id": 150161,
+      "name": "니트 & 가디건",
+      "key": "knitwear",
+      "path": "57894,150160,150161,",
+      "gender_id": 57894,
+      "gender_name": "KIDS",
+      "class_id": 150160,
+      "class_name": "여아",
+      "category_id": 150161,
+      "category_name": "니트 & 가디건",
+      "parent_ids": [
+        57894,
+        150160
+      ],
+      "parent_names": [
+        "KIDS",
+        "여아"
+      ],
+      "raw": {
+        "id": 150161,
+        "name": "니트 & 가디건",
+        "key": "knitwear",
         "parents": [
           {
             "id": 57894,
