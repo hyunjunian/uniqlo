@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-22T23:56:49.887021+00:00",
+  "collected_at": "2026-12-23T23:49:59.335173+00:00",
   "source": "https://www.uniqlo.com/kr/api/commerce/v5/ko/products/taxonomies",
   "category_count": 266,
   "categories": [
@@ -3926,6 +3926,44 @@
     },
     {
       "level": "category",
+      "id": 58015,
+      "name": "팬츠",
+      "key": "pants",
+      "path": "57892,57962,58015,",
+      "gender_id": 57892,
+      "gender_name": "WOMEN",
+      "class_id": 57962,
+      "class_name": "스포츠 유틸리티 웨어",
+      "category_id": 58015,
+      "category_name": "팬츠",
+      "parent_ids": [
+        57892,
+        57962
+      ],
+      "parent_names": [
+        "WOMEN",
+        "스포츠 유틸리티 웨어"
+      ],
+      "raw": {
+        "id": 58015,
+        "name": "팬츠",
+        "key": "pants",
+        "parents": [
+          {
+            "id": 57892,
+            "name": "WOMEN",
+            "key": "women"
+          },
+          {
+            "id": 57962,
+            "name": "스포츠 유틸리티 웨어",
+            "key": "sport-utility-wear"
+          }
+        ]
+      }
+    },
+    {
+      "level": "category",
       "id": 58013,
       "name": "아우터",
       "key": "outerwear",
@@ -3986,44 +4024,6 @@
         "id": 58014,
         "name": "상의",
         "key": "tops",
-        "parents": [
-          {
-            "id": 57892,
-            "name": "WOMEN",
-            "key": "women"
-          },
-          {
-            "id": 57962,
-            "name": "스포츠 유틸리티 웨어",
-            "key": "sport-utility-wear"
-          }
-        ]
-      }
-    },
-    {
-      "level": "category",
-      "id": 58015,
-      "name": "팬츠",
-      "key": "pants",
-      "path": "57892,57962,58015,",
-      "gender_id": 57892,
-      "gender_name": "WOMEN",
-      "class_id": 57962,
-      "class_name": "스포츠 유틸리티 웨어",
-      "category_id": 58015,
-      "category_name": "팬츠",
-      "parent_ids": [
-        57892,
-        57962
-      ],
-      "parent_names": [
-        "WOMEN",
-        "스포츠 유틸리티 웨어"
-      ],
-      "raw": {
-        "id": 58015,
-        "name": "팬츠",
-        "key": "pants",
         "parents": [
           {
             "id": 57892,
