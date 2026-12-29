@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-27T23:09:50.333706+00:00",
+  "collected_at": "2026-12-29T02:35:16.745585+00:00",
   "source": "https://www.uniqlo.com/kr/api/commerce/v5/ko/products/taxonomies",
   "category_count": 266,
   "categories": [
@@ -2406,6 +2406,44 @@
     },
     {
       "level": "category",
+      "id": 58018,
+      "name": "에어리즘",
+      "key": "airism",
+      "path": "57892,57963,58018,",
+      "gender_id": 57892,
+      "gender_name": "WOMEN",
+      "class_id": 57963,
+      "class_name": "이너웨어",
+      "category_id": 58018,
+      "category_name": "에어리즘",
+      "parent_ids": [
+        57892,
+        57963
+      ],
+      "parent_names": [
+        "WOMEN",
+        "이너웨어"
+      ],
+      "raw": {
+        "id": 58018,
+        "name": "에어리즘",
+        "key": "airism",
+        "parents": [
+          {
+            "id": 57892,
+            "name": "WOMEN",
+            "key": "women"
+          },
+          {
+            "id": 57963,
+            "name": "이너웨어",
+            "key": "innerwear"
+          }
+        ]
+      }
+    },
+    {
+      "level": "category",
       "id": 58020,
       "name": "와이어리스 브라",
       "key": "bras",
@@ -2428,120 +2466,6 @@
         "id": 58020,
         "name": "와이어리스 브라",
         "key": "bras",
-        "parents": [
-          {
-            "id": 57892,
-            "name": "WOMEN",
-            "key": "women"
-          },
-          {
-            "id": 57963,
-            "name": "이너웨어",
-            "key": "innerwear"
-          }
-        ]
-      }
-    },
-    {
-      "level": "category",
-      "id": 58022,
-      "name": "언더웨어",
-      "key": "underwear",
-      "path": "57892,57963,58022,",
-      "gender_id": 57892,
-      "gender_name": "WOMEN",
-      "class_id": 57963,
-      "class_name": "이너웨어",
-      "category_id": 58022,
-      "category_name": "언더웨어",
-      "parent_ids": [
-        57892,
-        57963
-      ],
-      "parent_names": [
-        "WOMEN",
-        "이너웨어"
-      ],
-      "raw": {
-        "id": 58022,
-        "name": "언더웨어",
-        "key": "underwear",
-        "parents": [
-          {
-            "id": 57892,
-            "name": "WOMEN",
-            "key": "women"
-          },
-          {
-            "id": 57963,
-            "name": "이너웨어",
-            "key": "innerwear"
-          }
-        ]
-      }
-    },
-    {
-      "level": "category",
-      "id": 141497,
-      "name": "코튼 이너탑",
-      "key": "undershirts",
-      "path": "57892,57963,141497,",
-      "gender_id": 57892,
-      "gender_name": "WOMEN",
-      "class_id": 57963,
-      "class_name": "이너웨어",
-      "category_id": 141497,
-      "category_name": "코튼 이너탑",
-      "parent_ids": [
-        57892,
-        57963
-      ],
-      "parent_names": [
-        "WOMEN",
-        "이너웨어"
-      ],
-      "raw": {
-        "id": 141497,
-        "name": "코튼 이너탑",
-        "key": "undershirts",
-        "parents": [
-          {
-            "id": 57892,
-            "name": "WOMEN",
-            "key": "women"
-          },
-          {
-            "id": 57963,
-            "name": "이너웨어",
-            "key": "innerwear"
-          }
-        ]
-      }
-    },
-    {
-      "level": "category",
-      "id": 58024,
-      "name": "양말",
-      "key": "socks",
-      "path": "57892,57963,58024,",
-      "gender_id": 57892,
-      "gender_name": "WOMEN",
-      "class_id": 57963,
-      "class_name": "이너웨어",
-      "category_id": 58024,
-      "category_name": "양말",
-      "parent_ids": [
-        57892,
-        57963
-      ],
-      "parent_names": [
-        "WOMEN",
-        "이너웨어"
-      ],
-      "raw": {
-        "id": 58024,
-        "name": "양말",
-        "key": "socks",
         "parents": [
           {
             "id": 57892,
@@ -2596,16 +2520,16 @@
     },
     {
       "level": "category",
-      "id": 58018,
-      "name": "에어리즘",
-      "key": "airism",
-      "path": "57892,57963,58018,",
+      "id": 141497,
+      "name": "코튼 이너탑",
+      "key": "undershirts",
+      "path": "57892,57963,141497,",
       "gender_id": 57892,
       "gender_name": "WOMEN",
       "class_id": 57963,
       "class_name": "이너웨어",
-      "category_id": 58018,
-      "category_name": "에어리즘",
+      "category_id": 141497,
+      "category_name": "코튼 이너탑",
       "parent_ids": [
         57892,
         57963
@@ -2615,9 +2539,85 @@
         "이너웨어"
       ],
       "raw": {
-        "id": 58018,
-        "name": "에어리즘",
-        "key": "airism",
+        "id": 141497,
+        "name": "코튼 이너탑",
+        "key": "undershirts",
+        "parents": [
+          {
+            "id": 57892,
+            "name": "WOMEN",
+            "key": "women"
+          },
+          {
+            "id": 57963,
+            "name": "이너웨어",
+            "key": "innerwear"
+          }
+        ]
+      }
+    },
+    {
+      "level": "category",
+      "id": 58022,
+      "name": "언더웨어",
+      "key": "underwear",
+      "path": "57892,57963,58022,",
+      "gender_id": 57892,
+      "gender_name": "WOMEN",
+      "class_id": 57963,
+      "class_name": "이너웨어",
+      "category_id": 58022,
+      "category_name": "언더웨어",
+      "parent_ids": [
+        57892,
+        57963
+      ],
+      "parent_names": [
+        "WOMEN",
+        "이너웨어"
+      ],
+      "raw": {
+        "id": 58022,
+        "name": "언더웨어",
+        "key": "underwear",
+        "parents": [
+          {
+            "id": 57892,
+            "name": "WOMEN",
+            "key": "women"
+          },
+          {
+            "id": 57963,
+            "name": "이너웨어",
+            "key": "innerwear"
+          }
+        ]
+      }
+    },
+    {
+      "level": "category",
+      "id": 58024,
+      "name": "양말",
+      "key": "socks",
+      "path": "57892,57963,58024,",
+      "gender_id": 57892,
+      "gender_name": "WOMEN",
+      "class_id": 57963,
+      "class_name": "이너웨어",
+      "category_id": 58024,
+      "category_name": "양말",
+      "parent_ids": [
+        57892,
+        57963
+      ],
+      "parent_names": [
+        "WOMEN",
+        "이너웨어"
+      ],
+      "raw": {
+        "id": 58024,
+        "name": "양말",
+        "key": "socks",
         "parents": [
           {
             "id": 57892,
@@ -5788,6 +5788,44 @@
     },
     {
       "level": "category",
+      "id": 58061,
+      "name": "에어리즘",
+      "key": "airism",
+      "path": "57893,57970,58061,",
+      "gender_id": 57893,
+      "gender_name": "MEN",
+      "class_id": 57970,
+      "class_name": "이너웨어",
+      "category_id": 58061,
+      "category_name": "에어리즘",
+      "parent_ids": [
+        57893,
+        57970
+      ],
+      "parent_names": [
+        "MEN",
+        "이너웨어"
+      ],
+      "raw": {
+        "id": 58061,
+        "name": "에어리즘",
+        "key": "airism",
+        "parents": [
+          {
+            "id": 57893,
+            "name": "MEN",
+            "key": "men"
+          },
+          {
+            "id": 57970,
+            "name": "이너웨어",
+            "key": "innerwear"
+          }
+        ]
+      }
+    },
+    {
+      "level": "category",
       "id": 58063,
       "name": "언더웨어",
       "key": "underwear",
@@ -5848,44 +5886,6 @@
         "id": 58065,
         "name": "양말",
         "key": "socks",
-        "parents": [
-          {
-            "id": 57893,
-            "name": "MEN",
-            "key": "men"
-          },
-          {
-            "id": 57970,
-            "name": "이너웨어",
-            "key": "innerwear"
-          }
-        ]
-      }
-    },
-    {
-      "level": "category",
-      "id": 58061,
-      "name": "에어리즘",
-      "key": "airism",
-      "path": "57893,57970,58061,",
-      "gender_id": 57893,
-      "gender_name": "MEN",
-      "class_id": 57970,
-      "class_name": "이너웨어",
-      "category_id": 58061,
-      "category_name": "에어리즘",
-      "parent_ids": [
-        57893,
-        57970
-      ],
-      "parent_names": [
-        "MEN",
-        "이너웨어"
-      ],
-      "raw": {
-        "id": 58061,
-        "name": "에어리즘",
-        "key": "airism",
         "parents": [
           {
             "id": 57893,
